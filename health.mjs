@@ -22,18 +22,18 @@ export function validateProbe(payload, source, language='en', requirements={}) {
     if (row.downloadService !== cfg.method) throw new ProbeError('invalid-response','Wrong download method');
     const raw = destination(row);
     if (typeof raw !== 'string' || !raw) throw new ProbeError('invalid-response','No destination URL');
+    const fileType=String(row.fileType || row.format || '').toLowerCase().replace(/^\./,'');
     if (raw.startsWith('magnet:')) {
       if (cfg.method !== 'torbox') throw new ProbeError('invalid-response','Magnet from a direct source');
       validateMagnet(raw);
     } else {
       // Search-contract validation is distinct from destination-policy/transfer evidence.
-      reviewedUrl(raw,source,{requirePolicy:false,filePath:true});
+      const url = reviewedUrl(raw,source,{requirePolicy:false,filePath:true});
+      if (source === 'standardebooks' && !decodeURIComponent(url.pathname).endsWith('.' + fileType)) {
+        throw new ProbeError('invalid-response','Standard Ebooks file path does not match the reported format');
+      }
     }
 
-    const fileType=String(row.fileType || row.format || '').toLowerCase().replace(/^\./,'');
-    if (source === 'standardebooks' && !new URL(raw).pathname.endsWith('.' + fileType)) {
-      throw new ProbeError('invalid-response','Standard Ebooks file path does not match the reported format');
-    }
     if (requirements.format) {
       const formats=requirements.format==='kindle' ? ['mobi','azw','azw3'] : [requirements.format];
       if (!formats.includes(fileType)) throw new ProbeError('invalid-response','Result does not match requested format');

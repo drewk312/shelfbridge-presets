@@ -27,6 +27,24 @@ test('rejects EPUB presented as Standard Ebooks AZW3', async () => {
     }),
   }), /media type/i);
 });
+
+test('keeps Standard Ebooks Kindle MIME scoped to AZW3 downloads', async () => {
+  for (const [source, url, type] of [
+    ['standardebooks', row.ebookUrl, 'application/x-mobi8-ebook'],
+    ['gutenberg', 'https://www.gutenberg.org/ebooks/84.epub3.images', 'application/x-mobi8-ebook'],
+    ['standardebooks', row.ebookUrl.replace(/\.epub$/, '.%61zw3'), 'application/epub+zip'],
+  ]) {
+    await assert.rejects(verifyDownload(url, {
+      source,
+      fetchImpl: async () => new Response(null, {
+        headers: { 'Content-Type': type, 'Content-Length': '8192' },
+      }),
+    }), /media type/i, `${source} ${url} ${type}`);
+  }
+  assert.equal(validateProbe({ results: [{
+    ...row, fileType: 'azw3', ebookUrl: row.ebookUrl.replace(/\.epub$/, '.%61zw3'),
+  }] }, 'standardebooks', 'en', { format: 'kindle' }), 1);
+});
 test('a provider probe cannot pass without provider attribution',()=>{
   assert.throws(()=>validateProbe({results:[{...row,source:undefined}]},'standardebooks'));
 });
