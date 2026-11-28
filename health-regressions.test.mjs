@@ -3,6 +3,48 @@ import assert from 'node:assert/strict';
 import {validateProbe,verifyDownload,runHealth} from './health.mjs';
 
 const row={source:'standardebooks',language:'English',downloadService:'direct',fileType:'epub',ebookUrl:'https://standardebooks.org/ebooks/a/b/downloads/c.epub'};
+
+test('accepts the Standard Ebooks AZW3 content type as headers-only evidence', async () => {
+  const url = row.ebookUrl.replace(/\.epub$/, '.azw3');
+  const result = await verifyDownload(url, {
+    source: 'standardebooks',
+    fetchImpl: async () => new Response(null, {
+      headers: { 'Content-Type': 'application/x-mobi8-ebook', 'Content-Length': '756715' },
+    }),
+  });
+  assert.equal(result.type, 'application/x-mobi8-ebook');
+  assert.equal(result.transferVerified, false);
+});
+
+test('rejects EPUB presented as Standard Ebooks AZW3', async () => {
+  assert.throws(() => validateProbe({
+    results: [{ ...row, fileType: 'azw3' }],
+  }, 'standardebooks', 'en', { format: 'kindle' }), /format/i);
+  await assert.rejects(verifyDownload(row.ebookUrl.replace(/\.epub$/, '.azw3'), {
+    source: 'standardebooks',
+    fetchImpl: async () => new Response(null, {
+      headers: { 'Content-Type': 'application/epub+zip', 'Content-Length': '685768' },
+    }),
+  }), /media type/i);
+});
+
+test('keeps Standard Ebooks Kindle MIME scoped to AZW3 downloads', async () => {
+  for (const [source, url, type] of [
+    ['standardebooks', row.ebookUrl, 'application/x-mobi8-ebook'],
+    ['gutenberg', 'https://www.gutenberg.org/ebooks/84.epub3.images', 'application/x-mobi8-ebook'],
+    ['standardebooks', row.ebookUrl.replace(/\.epub$/, '.%61zw3'), 'application/epub+zip'],
+  ]) {
+    await assert.rejects(verifyDownload(url, {
+      source,
+      fetchImpl: async () => new Response(null, {
+        headers: { 'Content-Type': type, 'Content-Length': '8192' },
+      }),
+    }), /media type/i, `${source} ${url} ${type}`);
+  }
+  assert.equal(validateProbe({ results: [{
+    ...row, fileType: 'azw3', ebookUrl: row.ebookUrl.replace(/\.epub$/, '.%61zw3'),
+  }] }, 'standardebooks', 'en', { format: 'kindle' }), 1);
+});
 test('a provider probe cannot pass without provider attribution',()=>{
   assert.throws(()=>validateProbe({results:[{...row,source:undefined}]},'standardebooks'));
 });
