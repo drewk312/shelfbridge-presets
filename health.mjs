@@ -31,6 +31,9 @@ export function validateProbe(payload, source, language='en', requirements={}) {
     }
 
     const fileType=String(row.fileType || row.format || '').toLowerCase().replace(/^\./,'');
+    if (source === 'standardebooks' && !new URL(raw).pathname.endsWith('.' + fileType)) {
+      throw new ProbeError('invalid-response','Standard Ebooks file path does not match the reported format');
+    }
     if (requirements.format) {
       const formats=requirements.format==='kindle' ? ['mobi','azw','azw3'] : [requirements.format];
       if (!formats.includes(fileType)) throw new ProbeError('invalid-response','Result does not match requested format');
