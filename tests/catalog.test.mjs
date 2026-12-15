@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 
 test('catalog pins exact bytes and never overclaims verification', () => {
-  const catalog = JSON.parse(readFileSync(new URL('./catalog.json', import.meta.url)));
+  const catalog = JSON.parse(readFileSync(new URL('../catalog.json', import.meta.url)));
   assert.equal(catalog.kind, 'shelfbridge-catalog');
   assert.equal(catalog.appImportable, false);
   assert.ok(catalog.presets.length > 0);
@@ -15,7 +15,7 @@ test('catalog pins exact bytes and never overclaims verification', () => {
     ids.add(entry.id);
     assert.match(entry.file, /^[a-z0-9-]+\.json$/);
     assert.ok(entry.language, 'catalog entry must record language');
-    const bytes = readFileSync(new URL(entry.file, import.meta.url));
+    const bytes = readFileSync(new URL('../' + entry.file, import.meta.url));
     assert.equal(entry.sha256, createHash('sha256').update(bytes).digest('hex'), 'stale bytes for ' + entry.file);
     const preset = JSON.parse(bytes);
     assert.equal(entry.id, preset.id);

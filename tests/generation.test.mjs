@@ -8,7 +8,7 @@ import { spawnSync } from 'node:child_process';
 
 test('release output is reproducible across calendar dates and checks registry drift', () => {
   const dir = mkdtempSync(join(tmpdir(),'shelfbridge-build-'));
-  const root = fileURLToPath(new URL('.',import.meta.url));
+  const root = fileURLToPath(new URL('..',import.meta.url));
   try {
     cpSync(root,dir,{recursive:true,filter:p=>!p.includes('.git') && !p.includes('.superpowers')});
     const build = day => spawnSync(process.execPath,[

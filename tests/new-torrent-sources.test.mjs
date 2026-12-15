@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {PRESETS} from './sources.mjs';
-import {makePreset} from './lib/preset.mjs';
+import {PRESETS} from '../sources.mjs';
+import {makePreset} from '../lib/preset.mjs';
 for(const [file,source] of [['ebooks-torrentcsv.json','torrentcsv'],['ebooks-nyaa.json','nyaa']]) test(file+' requires EPUBs and explicit torrent routing',()=>{
  const spec=PRESETS.find(s=>s.file===file); assert.ok(spec);
  const p=makePreset(spec),u=new URL(p.search.request.url);

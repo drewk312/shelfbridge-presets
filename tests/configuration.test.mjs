@@ -1,8 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { PRESETS } from './sources.mjs';
-import { makePreset } from './lib/preset.mjs';
-import { PRESET_REGISTRY, applyPresetToUrl } from './preset-registry.mjs';
+import { PRESETS } from '../sources.mjs';
+import { makePreset } from '../lib/preset.mjs';
+import { PRESET_REGISTRY, applyPresetToUrl } from '../preset-registry.mjs';
 const spec = file => PRESETS.find(p => p.file === file);
 
 for (const [file, lang, mode] of [

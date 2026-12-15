@@ -1,13 +1,13 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { PRESETS, PROVIDERS } from './sources.mjs';
-import { ALLOWED_MAPPINGS, LANGUAGE_LABELS } from './mapping.mjs';
-import { rpmFor, isChapterSource } from './lib/preset.mjs';
+import { PRESETS, PROVIDERS } from '../sources.mjs';
+import { ALLOWED_MAPPINGS, LANGUAGE_LABELS } from '../mapping.mjs';
+import { rpmFor, isChapterSource } from '../lib/preset.mjs';
 
 for (const spec of PRESETS) {
   test(spec.file + ' is contract-clean and self-consistent', () => {
-    const text = readFileSync(new URL(spec.file, import.meta.url), 'utf8');
+    const text = readFileSync(new URL('../' + spec.file, import.meta.url), 'utf8');
     const p = JSON.parse(text);
     assert.equal(p.id, spec.id);
     assert.equal(p.kind, 'search');
@@ -116,7 +116,7 @@ test('language codes used by presets all have an accepted-label pattern', () => 
 
 test('direct CBZ manga presets route to the chapter service', () => {
   for (const file of ['manga-mangapark.json', 'manga-mangapill.json', 'manga-mangadex.json']) {
-    const url = new URL(JSON.parse(readFileSync(new URL(file, import.meta.url), 'utf8')).search.request.url);
+    const url = new URL(JSON.parse(readFileSync(new URL('../' + file, import.meta.url), 'utf8')).search.request.url);
     assert.equal(url.pathname, '/public/manga/chapters', file);
   }
 });

@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-const {validateProbe}=await import('./health.mjs').catch(()=>({}));
+const {validateProbe}=await import('../health.mjs').catch(()=>({}));
 const fixture={results:[{source:'standardebooks',language:'en-GB',downloadService:'direct',fileType:'epub',ebookUrl:'https://standardebooks.org/ebooks/author/title/downloads/title.epub'}]};
 test('health accepts a direct English result from the intended source',()=>{assert.equal(typeof validateProbe,'function');assert.equal(validateProbe(fixture,'standardebooks'),1);});
 for(const [name,data,source] of [

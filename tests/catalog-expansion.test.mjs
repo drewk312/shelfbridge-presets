@@ -1,9 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {PRESETS} from './sources.mjs';
-import {makePreset} from './lib/preset.mjs';
-import {exclusionsFor} from './mapping.mjs';
+import {PRESETS} from '../sources.mjs';
+import {makePreset} from '../lib/preset.mjs';
+import {exclusionsFor} from '../mapping.mjs';
 
 for(const [format,allowed,excluded] of [
   ['epub','epub',['pdf','mobi','azw3']],
@@ -35,7 +35,7 @@ for(const file of ['ebooks-epub.json','public-domain-all.json','public-domain-eb
 }
 
 test('README lists every preset with its importable raw JSON URL',()=>{
-  const readme=readFileSync(new URL('./README.md',import.meta.url),'utf8');
+  const readme=readFileSync(new URL('../README.md',import.meta.url),'utf8');
   for(const spec of PRESETS){
     assert.ok(readme.includes('['+spec.file+'](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/'+spec.file+')'),'missing '+spec.file);
   }

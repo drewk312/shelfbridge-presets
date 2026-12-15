@@ -318,7 +318,7 @@ const RAW_BASE = 'https://raw.githubusercontent.com/YOURUSER/shelfbridge-presets
 
 ```bash
 node build.mjs
-node --test *.test.mjs
+node --test tests/*.test.mjs
 ```
 
 5. Commit and push to `main`.

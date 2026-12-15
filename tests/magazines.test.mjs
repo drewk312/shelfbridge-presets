@@ -1,13 +1,13 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {searchMagazines} from './server/magazines.mjs';
+import {searchMagazines} from '../server/magazines.mjs';
 test('returns hosted PDF URLs only for resolved magazine files',async()=>{
  const fetchImpl=async url=>new Response(url.includes('?s=')?'<h2><a href="https://freemagazines.top/science-issue">Science Issue</a></h2>':'<a href="https://easyupload.us/ABC123/preview">PDF</a>');
  const rows=await searchMagazines('Science',{fetchImpl});
  assert.equal(rows[0].url,'https://search.inkecho.duckdns.org/dl/magazine/ABC123.pdf');
  assert.equal(rows[0].fileType,'pdf');
 });
-import {fetchMagazine} from './server/magazines.mjs';
+import {fetchMagazine} from '../server/magazines.mjs';
 test('rejects non-PDF responses instead of returning error pages',async()=>{
  await assert.rejects(fetchMagazine('ABC123',{fetchImpl:async url=>new Response(url.includes('/preview')?'<a href="/secure/file-range/FILE123">read</a>':'<html>error</html>')}),/Invalid PDF/);
 });

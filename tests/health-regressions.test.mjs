@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {validateProbe,verifyDownload,runHealth} from './health.mjs';
+import {validateProbe,verifyDownload,runHealth} from '../health.mjs';
 
 const row={source:'standardebooks',language:'English',downloadService:'direct',fileType:'epub',ebookUrl:'https://standardebooks.org/ebooks/a/b/downloads/c.epub'};
 test('a provider probe cannot pass without provider attribution',()=>{

@@ -20,4 +20,4 @@ jobs:
         with:
           node-version: '22'
       - run: node build.mjs --check
-      - run: node --test *.test.mjs
+      - run: node --test tests/*.test.mjs

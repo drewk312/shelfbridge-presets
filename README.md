@@ -133,7 +133,7 @@ Requires Node.js 22. Edit sources.mjs, mapping.mjs or the builders, then run:
 
 ```sh
 node build.mjs
-node --test *.test.mjs
+node --test tests/*.test.mjs
 node build.mjs --check
 ```
 
