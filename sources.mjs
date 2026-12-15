@@ -26,6 +26,7 @@ export const PROVIDERS = {
   dbooks: { label: 'DBooks', media: 'ebook', method: 'direct', rpm: 8, rowSource: 'dbooks', hosts: null, pathPattern: null, fileType: null },
   goldenaudiobooks: { label: 'Golden Audiobooks', media: 'audiobook', method: 'direct', rpm: 8, rowSource: 'goldenaudiobooks', hosts: null, pathPattern: null, fileType: null },
   fulllengthaudiobooks: { label: 'FullLengthAudiobooks', media: 'audiobook', method: 'direct', rpm: 8, rowSource: 'fulllengthaudiobooks', hosts: null, pathPattern: null, fileType: null },
+  iamgoingtoread: { label: 'IamGoingToRead', media: 'audiobook', method: 'direct', rpm: 8, rowSource: 'iamgoingtoread', hosts: null, pathPattern: null, fileType: null },
   freemagazines: { label: 'FreeMagazines', media: 'magazine', method: 'direct', rpm: 8, rowSource: 'freemagazines', hosts: ['search.inkecho.duckdns.org'], pathPattern: '^/dl/magazine/[A-Za-z0-9]+[.]pdf$', fileType: 'pdf' }
 };
 
@@ -69,6 +70,7 @@ export const PRESETS = [
   { file: 'ebooks-dbooks.json', id: 'shelfbridge-ebooks-dbooks-v1', name: 'ShelfBridge — DBooks', version: V, language: 'any', contentType: 'ebook', contentTypes: ['ebook'], downloadMethod: 'direct', sources: ['dbooks'], limit: 40, threshold: 0.4, routing: 'explicit', status: 'pilot', description: 'Open-access technical books from DBooks. Upstream language labels are unavailable.', compatNote: 'Direct files only.' },
   { file: 'audiobooks-golden.json', id: 'shelfbridge-audiobooks-golden-v1', name: 'ShelfBridge — Golden Audiobooks', version: V, language: 'any', contentType: 'audiobook', contentTypes: ['audiobook'], downloadMethod: 'direct', routing: 'explicit', sources: ['goldenaudiobooks'], limit: 40, threshold: 0.4, status: 'candidate', description: 'GoldenAudiobooks chapter ZIP archives. Search and archive headers verified; full transfers remain unverified. Language labels are unavailable.', compatNote: 'Direct files only.' },
   { file: 'audiobooks-fulllength.json', id: 'shelfbridge-audiobooks-fulllength-v1', name: 'ShelfBridge — FullLengthAudiobooks', version: V, language: 'any', contentType: 'audiobook', contentTypes: ['audiobook'], downloadMethod: 'direct', sources: ['fulllengthaudiobooks'], limit: 40, threshold: 0.4, routing: 'explicit', status: 'pilot', description: 'FullLengthAudiobooks chapters packaged as ZIP archives. Source language labels are unavailable.', compatNote: 'Direct files only.' },
+  { file: 'audiobooks-iamgoingtoread.json', id: 'shelfbridge-audiobooks-iamgoingtoread-v1', name: 'ShelfBridge — IamGoingToRead', version: V, language: 'any', contentType: 'audiobook', contentTypes: ['audiobook'], downloadMethod: 'direct', routing: 'explicit', sources: ['iamgoingtoread'], limit: 8, threshold: 0.4, status: 'candidate', description: 'Full-length M4B audiobooks from IamGoingToRead. Single-file direct downloads with signed links; the community file hosts carry no uptime guarantee.', compatNote: 'Direct files only.' },
 ];
 
 // Additional views over existing backend providers.

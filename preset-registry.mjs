@@ -297,6 +297,14 @@ export const PRESET_REGISTRY = {
     "languageMode": "any",
     "media": "audiobook"
   },
+  "audiobooks-iamgoingtoread": {
+    "sources": "iamgoingtoread",
+    "debrid": "direct",
+    "profile": "best",
+    "lang": "any",
+    "languageMode": "any",
+    "media": "audiobook"
+  },
   "best-manga": {
     "sources": "tcbscans,mangapill,mangafire,comick",
     "debrid": "direct",
@@ -544,6 +552,7 @@ export const PRESET_ALIASES = {
   "shelfbridge-ebooks-dbooks-v1": "ebooks-dbooks",
   "shelfbridge-audiobooks-golden-v1": "audiobooks-golden",
   "shelfbridge-audiobooks-fulllength-v1": "audiobooks-fulllength",
+  "shelfbridge-audiobooks-iamgoingtoread-v1": "audiobooks-iamgoingtoread",
   "shelfbridge-best-manga-v1": "best-manga",
   "shelfbridge-best-comics-v1": "best-comics",
   "shelfbridge-best-audiobooks-v1": "best-audiobooks",

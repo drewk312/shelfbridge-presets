@@ -1432,6 +1432,44 @@
       }
     },
     {
+      "id": "shelfbridge-audiobooks-iamgoingtoread-v1",
+      "name": "ShelfBridge — IamGoingToRead",
+      "file": "audiobooks-iamgoingtoread.json",
+      "url": "https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/audiobooks-iamgoingtoread.json",
+      "sha256": "415311c04a2d9174add76cf2c9a0d9958a9f1a0aa72f640fb89f3b61c08ff340",
+      "status": "candidate",
+      "contentTypes": [
+        "audiobook"
+      ],
+      "downloadMethod": "direct",
+      "requiresDebrid": false,
+      "language": "any",
+      "languageMode": "any",
+      "providers": [
+        "iamgoingtoread"
+      ],
+      "verification": {
+        "checkedOn": null,
+        "search": "unverified",
+        "download": "unverified",
+        "continuousMonitoring": false
+      },
+      "compatibility": {
+        "lantern-and-leaf": {
+          "status": "not-tested"
+        },
+        "ink-and-echo": {
+          "status": "not-tested"
+        },
+        "bokumi": {
+          "status": "not-tested"
+        },
+        "manga-comics-app": {
+          "status": "not-tested"
+        }
+      }
+    },
+    {
       "id": "shelfbridge-best-manga-v1",
       "name": "ShelfBridge — Best Manga",
       "file": "best-manga.json",

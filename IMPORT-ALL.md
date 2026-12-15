@@ -42,6 +42,7 @@ Pilot presets have incomplete verification. Candidates have unconfirmed backend 
 | ShelfBridge — DBooks | direct | pilot | [ebooks-dbooks.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/ebooks-dbooks.json) |
 | ShelfBridge — Golden Audiobooks | direct | candidate | [audiobooks-golden.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/audiobooks-golden.json) |
 | ShelfBridge — FullLengthAudiobooks | direct | pilot | [audiobooks-fulllength.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/audiobooks-fulllength.json) |
+| ShelfBridge — IamGoingToRead | direct | candidate | [audiobooks-iamgoingtoread.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/audiobooks-iamgoingtoread.json) |
 | ShelfBridge — Best Manga | direct | pilot | [best-manga.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/best-manga.json) |
 | ShelfBridge — Best Comics | direct | pilot | [best-comics.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/best-comics.json) |
 | ShelfBridge — Best Audiobooks | torbox | pilot | [best-audiobooks.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/best-audiobooks.json) |
