@@ -1298,7 +1298,7 @@
       "name": "ShelfBridge — Best Manga",
       "file": "best-manga.json",
       "url": "https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/best-manga.json",
-      "sha256": "b26a6862742a3d4156adb0037a1e6f1c51efd26203ec9426cfeb993b4199b04c",
+      "sha256": "eb9871152c82db3361ed037025ac431b93c9b8e976b1c86daadc89ab05367d84",
       "status": "pilot",
       "contentTypes": [
         "manga"
@@ -1310,7 +1310,6 @@
       "providers": [
         "tcbscans",
         "mangapill",
-        "mangafire",
         "comick"
       ],
       "verification": {
@@ -1659,44 +1658,6 @@
       "languageMode": "any",
       "providers": [
         "mangadex"
-      ],
-      "verification": {
-        "checkedOn": null,
-        "search": "pending",
-        "download": "unverified",
-        "continuousMonitoring": false
-      },
-      "compatibility": {
-        "lantern-and-leaf": {
-          "status": "not-tested"
-        },
-        "ink-and-echo": {
-          "status": "not-tested"
-        },
-        "bokumi": {
-          "status": "not-tested"
-        },
-        "manga-comics-app": {
-          "status": "not-tested"
-        }
-      }
-    },
-    {
-      "id": "shelfbridge-manga-mangafire-v1",
-      "name": "ShelfBridge — MangaFire",
-      "file": "manga-mangafire.json",
-      "url": "https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/manga-mangafire.json",
-      "sha256": "483234516ff123b0d7e42c98e19e0f6bf13b68fd164ce186134012fb792c1cd9",
-      "status": "pilot",
-      "contentTypes": [
-        "manga"
-      ],
-      "downloadMethod": "direct",
-      "requiresDebrid": false,
-      "language": "any",
-      "languageMode": "any",
-      "providers": [
-        "mangafire"
       ],
       "verification": {
         "checkedOn": null,

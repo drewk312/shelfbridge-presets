@@ -1,11 +1,11 @@
 # Coverage
 
-57 presets, 24 referenced providers.
+56 presets, 23 referenced providers.
 
 | Status | Presets |
 | --- | ---: |
 | stable | 0 |
-| pilot | 46 |
+| pilot | 45 |
 | candidate | 11 |
 
 A pilot is available for testing. A candidate has unconfirmed backend or download support. Stable status requires recorded app-version evidence for import, search, resolution, download and refresh. No native-app verification is recorded in this release.
