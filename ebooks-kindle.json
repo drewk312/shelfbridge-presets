@@ -55,14 +55,10 @@
     "preset": "ebooks-kindle",
     "languageMode": "strict",
     "selectedSources": [
-      "annas",
-      "zlib",
       "libgenli",
       "standardebooks"
     ],
     "sources": [
-      "annas",
-      "zlib",
       "libgenli",
       "standardebooks"
     ],
@@ -70,8 +66,8 @@
     "formatTarget": "kindle"
   },
   "rateLimit": {
-    "requestsPerMinute": 4,
-    "retryAfterMs": 15000
+    "requestsPerMinute": 6,
+    "retryAfterMs": 10000
   },
   "matching": {
     "algorithm": "fuzzy",
@@ -82,7 +78,7 @@
       "cacheNotifyUrl": "https://search.inkecho.duckdns.org/public/ebook/debrid-notify",
       "request": {
         "method": "POST",
-        "url": "https://search.inkecho.duckdns.org/public/ebook/search?debrid=direct&profile=best&client=ink-hosted&cacheBust=source-speed-v4&torboxTier=standard&titleStyle=clean&preset=ebooks-kindle&sources=annas%2Czlib%2Clibgenli%2Cstandardebooks&lang=en&languageMode=strict&format=kindle",
+        "url": "https://search.inkecho.duckdns.org/public/ebook/search?debrid=direct&profile=best&client=ink-hosted&cacheBust=source-speed-v4&torboxTier=standard&titleStyle=clean&preset=ebooks-kindle&sources=libgenli%2Cstandardebooks&lang=en&languageMode=strict&format=kindle",
         "timeout": 22000,
         "headers": {
           "Accept": "application/json",
@@ -213,7 +209,7 @@
       "cacheNotifyUrl": "https://search.inkecho.duckdns.org/public/ebook/debrid-notify",
       "request": {
         "method": "POST",
-        "url": "https://search.inkecho.duckdns.org/public/ebook/search?debrid=direct&profile=best&client=ink-hosted&cacheBust=source-speed-v4&torboxTier=standard&titleStyle=clean&preset=ebooks-kindle&sources=annas%2Czlib%2Clibgenli%2Cstandardebooks&lang=en&languageMode=strict&format=kindle",
+        "url": "https://search.inkecho.duckdns.org/public/ebook/search?debrid=direct&profile=best&client=ink-hosted&cacheBust=source-speed-v4&torboxTier=standard&titleStyle=clean&preset=ebooks-kindle&sources=libgenli%2Cstandardebooks&lang=en&languageMode=strict&format=kindle",
         "timeout": 22000,
         "headers": {
           "Accept": "application/json",
@@ -345,7 +341,7 @@
     "cacheNotifyUrl": "https://search.inkecho.duckdns.org/public/ebook/debrid-notify",
     "request": {
       "method": "POST",
-      "url": "https://search.inkecho.duckdns.org/public/ebook/search?debrid=direct&profile=best&client=ink-hosted&cacheBust=source-speed-v4&torboxTier=standard&titleStyle=clean&preset=ebooks-kindle&sources=annas%2Czlib%2Clibgenli%2Cstandardebooks&lang=en&languageMode=strict&format=kindle",
+      "url": "https://search.inkecho.duckdns.org/public/ebook/search?debrid=direct&profile=best&client=ink-hosted&cacheBust=source-speed-v4&torboxTier=standard&titleStyle=clean&preset=ebooks-kindle&sources=libgenli%2Cstandardebooks&lang=en&languageMode=strict&format=kindle",
       "timeout": 22000,
       "headers": {
         "Accept": "application/json",

@@ -54,22 +54,16 @@
     "searchArchitecture": "bounded-distinct-providers-v4",
     "preset": "ebooks-pdf",
     "languageMode": "strict",
-    "selectedSources": [
-      "annas",
-      "zlib",
-      "libgenli"
-    ],
+    "standaloneSource": "libgenli",
     "sources": [
-      "annas",
-      "zlib",
       "libgenli"
     ],
     "sourceContract": "typed-media-v2",
     "formatTarget": "pdf"
   },
   "rateLimit": {
-    "requestsPerMinute": 4,
-    "retryAfterMs": 15000
+    "requestsPerMinute": 6,
+    "retryAfterMs": 10000
   },
   "matching": {
     "algorithm": "fuzzy",
@@ -80,7 +74,7 @@
       "cacheNotifyUrl": "https://search.inkecho.duckdns.org/public/ebook/debrid-notify",
       "request": {
         "method": "POST",
-        "url": "https://search.inkecho.duckdns.org/public/ebook/search?debrid=direct&profile=best&client=ink-hosted&cacheBust=source-speed-v4&torboxTier=standard&titleStyle=clean&media=ebook&sources=annas%2Czlib%2Clibgenli&lang=en&languageMode=strict&format=pdf",
+        "url": "https://search.inkecho.duckdns.org/public/ebook/search?debrid=direct&profile=best&client=ink-hosted&cacheBust=source-speed-v4&torboxTier=standard&titleStyle=clean&media=ebook&sources=libgenli&lang=en&languageMode=strict&format=pdf",
         "timeout": 22000,
         "headers": {
           "Accept": "application/json",
@@ -210,7 +204,7 @@
       "cacheNotifyUrl": "https://search.inkecho.duckdns.org/public/ebook/debrid-notify",
       "request": {
         "method": "POST",
-        "url": "https://search.inkecho.duckdns.org/public/ebook/search?debrid=direct&profile=best&client=ink-hosted&cacheBust=source-speed-v4&torboxTier=standard&titleStyle=clean&media=ebook&sources=annas%2Czlib%2Clibgenli&lang=en&languageMode=strict&format=pdf",
+        "url": "https://search.inkecho.duckdns.org/public/ebook/search?debrid=direct&profile=best&client=ink-hosted&cacheBust=source-speed-v4&torboxTier=standard&titleStyle=clean&media=ebook&sources=libgenli&lang=en&languageMode=strict&format=pdf",
         "timeout": 22000,
         "headers": {
           "Accept": "application/json",
@@ -341,7 +335,7 @@
     "cacheNotifyUrl": "https://search.inkecho.duckdns.org/public/ebook/debrid-notify",
     "request": {
       "method": "POST",
-      "url": "https://search.inkecho.duckdns.org/public/ebook/search?debrid=direct&profile=best&client=ink-hosted&cacheBust=source-speed-v4&torboxTier=standard&titleStyle=clean&media=ebook&sources=annas%2Czlib%2Clibgenli&lang=en&languageMode=strict&format=pdf",
+      "url": "https://search.inkecho.duckdns.org/public/ebook/search?debrid=direct&profile=best&client=ink-hosted&cacheBust=source-speed-v4&torboxTier=standard&titleStyle=clean&media=ebook&sources=libgenli&lang=en&languageMode=strict&format=pdf",
       "timeout": 22000,
       "headers": {
         "Accept": "application/json",

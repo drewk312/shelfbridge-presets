@@ -12,7 +12,6 @@ Pilot presets have incomplete verification. Candidates have unconfirmed backend 
 | ShelfBridge — Public-domain Ebooks | direct | pilot | [public-domain-ebooks.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/public-domain-ebooks.json) |
 | ShelfBridge — Kindle formats | direct | pilot | [ebooks-kindle.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/ebooks-kindle.json) |
 | ShelfBridge — PDF | direct | pilot | [ebooks-pdf.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/ebooks-pdf.json) |
-| ShelfBridge — Anna's Archive | direct | pilot | [ebooks-annas.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/ebooks-annas.json) |
 | ShelfBridge — Z-Library | direct | pilot | [ebooks-zlib.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/ebooks-zlib.json) |
 | ShelfBridge — LibGen | direct | pilot | [ebooks-libgen.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/ebooks-libgen.json) |
 | ShelfBridge — Standard Ebooks | direct | pilot | [ebooks-standardebooks.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/ebooks-standardebooks.json) |
@@ -27,15 +26,12 @@ Pilot presets have incomplete verification. Candidates have unconfirmed backend 
 | ShelfBridge — Audiobooks (Romanian) | torbox | candidate | [audiobooks-ro.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/audiobooks-ro.json) |
 | ShelfBridge — Audiobooks (Arabic) | torbox | candidate | [audiobooks-ar.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/audiobooks-ar.json) |
 | ShelfBridge — Audiobooks (Any language) | torbox | pilot | [audiobooks-any.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/audiobooks-any.json) |
-| ShelfBridge — Mobilism (Romanian) | direct | candidate | [mobilism-ro.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/mobilism-ro.json) |
-| ShelfBridge — Mobilism (Arabic) | direct | candidate | [mobilism-ar.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/mobilism-ar.json) |
 | ShelfBridge — Fast Audiobooks | torbox | pilot | [fast-audiobooks.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/fast-audiobooks.json) |
 | ShelfBridge — AudioBookBay | torbox | pilot | [audiobooks-abb.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/audiobooks-abb.json) |
 | ShelfBridge — M4B Audiobooks | torbox | pilot | [audiobooks-m4b.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/audiobooks-m4b.json) |
 | ShelfBridge — Dolby Atmos M4B | torbox | pilot | [audiobooks-atmos-m4b.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/audiobooks-atmos-m4b.json) |
 | ShelfBridge — LibriVox Audiobook Archives | direct | pilot | [librivox-audiobooks.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/librivox-audiobooks.json) |
 | ShelfBridge — Magazines | direct | pilot | [magazines.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/magazines.json) |
-| ShelfBridge — Mobilism Releases | direct | pilot | [mobilism.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/mobilism.json) |
 | ShelfBridge — Manga | torbox | pilot | [manga.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/manga.json) |
 | ShelfBridge — Comics | direct | pilot | [comics.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/comics.json) |
 | ShelfBridge — Comics + Manga | torbox | pilot | [comics-manga.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/comics-manga.json) |

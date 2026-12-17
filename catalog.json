@@ -12,7 +12,7 @@
       "name": "ShelfBridge — Direct books and audiobook archives",
       "file": "all.json",
       "url": "https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/all.json",
-      "sha256": "91b6bcfd49ff77d0558a29e3418686b9892edb97054694fda1a5dda85ac8e298",
+      "sha256": "93a22162c505933025cd80f330129b6c2147a1e7c2cf30c792c068bb9a1ddb4e",
       "status": "pilot",
       "contentTypes": [
         "audiobook",
@@ -23,8 +23,6 @@
       "language": "en",
       "languageMode": "strict",
       "providers": [
-        "annas",
-        "zlib",
         "libgenli",
         "standardebooks",
         "gutenberg",
@@ -56,7 +54,7 @@
       "name": "ShelfBridge — Direct Ebooks",
       "file": "direct-ebooks.json",
       "url": "https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/direct-ebooks.json",
-      "sha256": "6acfafeb003e2da3046d4fcb00dfb77982c7bb80962080a438d361d3bb074aeb",
+      "sha256": "58bed70c14e0ca97af3495cc8ccf9b13d31789915de35d0a0c88b9ffd6839b69",
       "status": "pilot",
       "contentTypes": [
         "ebook"
@@ -66,8 +64,6 @@
       "language": "en",
       "languageMode": "strict",
       "providers": [
-        "annas",
-        "zlib",
         "libgenli",
         "standardebooks",
         "gutenberg"
@@ -98,7 +94,7 @@
       "name": "ShelfBridge — Fast Ebooks",
       "file": "fast-ebooks.json",
       "url": "https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/fast-ebooks.json",
-      "sha256": "da0d8047d290d6714e05a4b1ace3c696569b775dfc18764f584053ed0f0411c4",
+      "sha256": "9eb4731958b120e749392ab8b905f69ff7f37437c20809c9f1646f3259a34002",
       "status": "pilot",
       "contentTypes": [
         "ebook"
@@ -108,7 +104,6 @@
       "language": "en",
       "languageMode": "strict",
       "providers": [
-        "annas",
         "libgenli"
       ],
       "verification": {
@@ -176,7 +171,7 @@
       "name": "ShelfBridge — Kindle formats",
       "file": "ebooks-kindle.json",
       "url": "https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/ebooks-kindle.json",
-      "sha256": "f749cf4625a30eebf511d856e6a114ec214791a8a3f81e9c46e3cde5d5bdd089",
+      "sha256": "52d34fe534246d2690166c334b96ad999d166b5e1eb58330ab111130b3650d7a",
       "status": "pilot",
       "contentTypes": [
         "ebook"
@@ -186,8 +181,6 @@
       "language": "en",
       "languageMode": "strict",
       "providers": [
-        "annas",
-        "zlib",
         "libgenli",
         "standardebooks"
       ],
@@ -218,7 +211,7 @@
       "name": "ShelfBridge — PDF",
       "file": "ebooks-pdf.json",
       "url": "https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/ebooks-pdf.json",
-      "sha256": "d6088dfc4df5929d0b89f00c908627d6699ccdfba0e322f66f49592c2e0d265c",
+      "sha256": "2fbad040e9d4857c92f9bd17173918ba1d88721cb39f6d8edcb1b69d0ead4b71",
       "status": "pilot",
       "contentTypes": [
         "ebook"
@@ -228,49 +221,9 @@
       "language": "en",
       "languageMode": "strict",
       "providers": [
-        "annas",
-        "zlib",
         "libgenli"
       ],
       "format": "pdf",
-      "verification": {
-        "checkedOn": null,
-        "search": "pending",
-        "download": "unverified",
-        "continuousMonitoring": false
-      },
-      "compatibility": {
-        "lantern-and-leaf": {
-          "status": "not-tested"
-        },
-        "ink-and-echo": {
-          "status": "not-tested"
-        },
-        "bokumi": {
-          "status": "not-tested"
-        },
-        "manga-comics-app": {
-          "status": "not-tested"
-        }
-      }
-    },
-    {
-      "id": "shelfbridge-ebooks-annas-v1",
-      "name": "ShelfBridge — Anna's Archive",
-      "file": "ebooks-annas.json",
-      "url": "https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/ebooks-annas.json",
-      "sha256": "e22ca4abaf4da2cd6f100ed0b535eb7c6de254e9d877c755e24263a87bf82560",
-      "status": "pilot",
-      "contentTypes": [
-        "ebook"
-      ],
-      "downloadMethod": "direct",
-      "requiresDebrid": false,
-      "language": "en",
-      "languageMode": "strict",
-      "providers": [
-        "annas"
-      ],
       "verification": {
         "checkedOn": null,
         "search": "pending",
@@ -297,7 +250,7 @@
       "name": "ShelfBridge — Z-Library",
       "file": "ebooks-zlib.json",
       "url": "https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/ebooks-zlib.json",
-      "sha256": "d75bc05417301dbbd78e27925eebb24c3f6b36ffdbb4ec4af38bdc325473574e",
+      "sha256": "077192c192ec6e5f26d4ccd3672d8242044d7aafe7ee7fbfdb60759eee1d6e16",
       "status": "pilot",
       "contentTypes": [
         "ebook"
@@ -449,7 +402,7 @@
       "name": "ShelfBridge — Ebooks (Spanish)",
       "file": "ebooks-es.json",
       "url": "https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/ebooks-es.json",
-      "sha256": "f0af26809969b54502c987a20effd1f7c6baef5e66bc82be7ca39966c4a26d3c",
+      "sha256": "8c158ca08532db176633316d7c0b2b2156b1de43324a2bb06015221e03feb18d",
       "status": "candidate",
       "contentTypes": [
         "ebook"
@@ -459,7 +412,6 @@
       "language": "es",
       "languageMode": "strict",
       "providers": [
-        "annas",
         "zlib",
         "libgenli",
         "standardebooks",
@@ -491,7 +443,7 @@
       "name": "ShelfBridge — Ebooks (French)",
       "file": "ebooks-fr.json",
       "url": "https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/ebooks-fr.json",
-      "sha256": "dd822fa0fe158abcfe6f2eafa8db2108ebea71cd1e06fc3ed84c241d1b5587fd",
+      "sha256": "7c8f10771b5cbeb91fd631e0dee6c8b19830a4972a6e807dff88780a201d4550",
       "status": "candidate",
       "contentTypes": [
         "ebook"
@@ -501,7 +453,6 @@
       "language": "fr",
       "languageMode": "strict",
       "providers": [
-        "annas",
         "zlib",
         "libgenli",
         "standardebooks",
@@ -533,7 +484,7 @@
       "name": "ShelfBridge — Ebooks (German)",
       "file": "ebooks-de.json",
       "url": "https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/ebooks-de.json",
-      "sha256": "11cc333c617ede82e8c6da54f77fdf95f06efb76392fc3dd08eab65d42042d78",
+      "sha256": "3adff2c72b3d7b883b33f9c63dc548817ab4ef1a21285967c10c6903210d2b50",
       "status": "candidate",
       "contentTypes": [
         "ebook"
@@ -543,7 +494,6 @@
       "language": "de",
       "languageMode": "strict",
       "providers": [
-        "annas",
         "zlib",
         "libgenli",
         "standardebooks",
@@ -575,7 +525,7 @@
       "name": "ShelfBridge — Ebooks (Romanian)",
       "file": "ebooks-ro.json",
       "url": "https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/ebooks-ro.json",
-      "sha256": "ac0ccc99811338dbea3cecc50c6338f1061f4561945b205835ad5280826e8403",
+      "sha256": "54b5b2aa8da3da8cf09cec485616fddaacf706a28b6a49cb702e6d81c4bba838",
       "status": "candidate",
       "contentTypes": [
         "ebook"
@@ -585,7 +535,6 @@
       "language": "ro",
       "languageMode": "strict",
       "providers": [
-        "annas",
         "zlib",
         "libgenli",
         "standardebooks",
@@ -617,7 +566,7 @@
       "name": "ShelfBridge — Ebooks (Arabic)",
       "file": "ebooks-ar.json",
       "url": "https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/ebooks-ar.json",
-      "sha256": "4ff95f92caf6d1e1e8ece086ba96cdab8165709dc1b711e1e9d2af13cba3c59d",
+      "sha256": "44fcef8a36f14ee20ce36ebbdc34cef4425f0d37f7ba50faaf596d3a31d576f9",
       "status": "candidate",
       "contentTypes": [
         "ebook"
@@ -627,7 +576,6 @@
       "language": "ar",
       "languageMode": "strict",
       "providers": [
-        "annas",
         "zlib",
         "libgenli",
         "standardebooks",
@@ -659,7 +607,7 @@
       "name": "ShelfBridge — Ebooks (Any language)",
       "file": "ebooks-any.json",
       "url": "https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/ebooks-any.json",
-      "sha256": "58f94ec944831be8a292f43bfa97b100707465cbef231f48d2c3de091d8335e4",
+      "sha256": "f00cfb381c4184602d251c5efc6235018f1155378bd3b99e25a65bc66a835b63",
       "status": "pilot",
       "contentTypes": [
         "ebook"
@@ -669,7 +617,6 @@
       "language": "any",
       "languageMode": "any",
       "providers": [
-        "annas",
         "zlib",
         "libgenli",
         "standardebooks",
@@ -831,84 +778,6 @@
       "verification": {
         "checkedOn": null,
         "search": "pending",
-        "download": "unverified",
-        "continuousMonitoring": false
-      },
-      "compatibility": {
-        "lantern-and-leaf": {
-          "status": "not-tested"
-        },
-        "ink-and-echo": {
-          "status": "not-tested"
-        },
-        "bokumi": {
-          "status": "not-tested"
-        },
-        "manga-comics-app": {
-          "status": "not-tested"
-        }
-      }
-    },
-    {
-      "id": "shelfbridge-mobilism-ro-v1",
-      "name": "ShelfBridge — Mobilism (Romanian)",
-      "file": "mobilism-ro.json",
-      "url": "https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/mobilism-ro.json",
-      "sha256": "0a781810a11b753b14b94801da9e6ade7549a538dddb9a5b87d5e5dcece80048",
-      "status": "candidate",
-      "contentTypes": [
-        "audiobook",
-        "ebook"
-      ],
-      "downloadMethod": "direct",
-      "requiresDebrid": false,
-      "language": "ro",
-      "languageMode": "strict",
-      "providers": [
-        "mobilism"
-      ],
-      "verification": {
-        "checkedOn": null,
-        "search": "unverified",
-        "download": "unverified",
-        "continuousMonitoring": false
-      },
-      "compatibility": {
-        "lantern-and-leaf": {
-          "status": "not-tested"
-        },
-        "ink-and-echo": {
-          "status": "not-tested"
-        },
-        "bokumi": {
-          "status": "not-tested"
-        },
-        "manga-comics-app": {
-          "status": "not-tested"
-        }
-      }
-    },
-    {
-      "id": "shelfbridge-mobilism-ar-v1",
-      "name": "ShelfBridge — Mobilism (Arabic)",
-      "file": "mobilism-ar.json",
-      "url": "https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/mobilism-ar.json",
-      "sha256": "6ca5f7751b01dfe66f32fee9fbfc0d8bf16ec4213aa70ac128a6e47b43b233b7",
-      "status": "candidate",
-      "contentTypes": [
-        "audiobook",
-        "ebook"
-      ],
-      "downloadMethod": "direct",
-      "requiresDebrid": false,
-      "language": "ar",
-      "languageMode": "strict",
-      "providers": [
-        "mobilism"
-      ],
-      "verification": {
-        "checkedOn": null,
-        "search": "unverified",
         "download": "unverified",
         "continuousMonitoring": false
       },
@@ -1135,45 +1004,6 @@
       "languageMode": "any",
       "providers": [
         "freemagazines"
-      ],
-      "verification": {
-        "checkedOn": null,
-        "search": "pending",
-        "download": "unverified",
-        "continuousMonitoring": false
-      },
-      "compatibility": {
-        "lantern-and-leaf": {
-          "status": "not-tested"
-        },
-        "ink-and-echo": {
-          "status": "not-tested"
-        },
-        "bokumi": {
-          "status": "not-tested"
-        },
-        "manga-comics-app": {
-          "status": "not-tested"
-        }
-      }
-    },
-    {
-      "id": "shelfbridge-mobilism-v1",
-      "name": "ShelfBridge — Mobilism Releases",
-      "file": "mobilism.json",
-      "url": "https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/mobilism.json",
-      "sha256": "ce83034c864f6635f27b350e89405fec3db07d79fd9f2723603ce23709626dff",
-      "status": "pilot",
-      "contentTypes": [
-        "audiobook",
-        "ebook"
-      ],
-      "downloadMethod": "direct",
-      "requiresDebrid": false,
-      "language": "en",
-      "languageMode": "strict",
-      "providers": [
-        "mobilism"
       ],
       "verification": {
         "checkedOn": null,
@@ -2206,7 +2036,7 @@
       "name": "ShelfBridge — Ebooks (Russian)",
       "file": "ebooks-ru.json",
       "url": "https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/ebooks-ru.json",
-      "sha256": "6808f6cc18b6fa002f0ac0222f5a78f234de2c331082359f48440901da404401",
+      "sha256": "93f4f1c098e37a114ae90467a1f57c18a5a11b860d1c689046a3719e03d4109d",
       "status": "candidate",
       "contentTypes": [
         "ebook"
@@ -2216,8 +2046,7 @@
       "language": "ru",
       "languageMode": "strict",
       "providers": [
-        "zlib",
-        "annas"
+        "zlib"
       ],
       "format": "epub",
       "verification": {

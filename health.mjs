@@ -133,12 +133,11 @@ function safeFailure(error) {
 // A probe that PASSES always reports 'passed'; these only relabel failures so
 // the daily workflow does not cry wolf about permanently dead, walled or
 // coverage-limited sources. Prune entries as conditions change — each carries
-// its evidence date.
+// its evidence date. Empty as of 2026-12-17: the permanently dead combos
+// (annas — shut down; mobilism — CF-walled egress; zlib-guest en presets —
+// DiamWall) were removed from the presets instead of relabeled, so every
+// remaining probe is a real, fixable one.
 const KNOWN_OUTAGES = {
-  annas: "Anna's Archive permanently shut down 2026-12-16 (enforcement); the shadow-library fallback answers rows under other source labels",
-  mobilism: "Cloudflare challenge blocks VPS egress (external, documented since Dec 2026)",
-  'zlib|en': "guest zlib catalog walled by DiamWall on this egress; shared access serves the dedicated sources=zlib&lang=any preset only",
-  'libgenli|en|ebook|kindle': "LibGen returned no mobi/azw/azw3 rows for kindle-format queries (verified across 8 titles, 2026-12-17)",
 };
 const knownOutageFor = (source, lang, media, format) =>
   KNOWN_OUTAGES[[source, lang, media, format || ''].join('|')] ||

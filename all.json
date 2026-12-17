@@ -3,7 +3,7 @@
   "kind": "search",
   "id": "shelfbridge-all-v1",
   "name": "ShelfBridge — Direct books and audiobook archives",
-  "description": "English ebooks from Anna's Archive, Z-Library, LibGen, Standard Ebooks and Gutenberg, plus LibriVox audiobook archives. Downloads use the hosted backend.",
+  "description": "English ebooks from LibGen, Standard Ebooks and Gutenberg, plus LibriVox audiobook archives. Downloads use the hosted backend.",
   "trustLabel": "User Added",
   "icon": "https://i.ibb.co/wJ13Y1y/logo.png",
   "provides": [
@@ -56,16 +56,12 @@
     "preset": "all",
     "languageMode": "strict",
     "selectedSources": [
-      "annas",
-      "zlib",
       "libgenli",
       "standardebooks",
       "gutendex",
       "librivox"
     ],
     "sources": [
-      "annas",
-      "zlib",
       "libgenli",
       "standardebooks",
       "gutenberg",
@@ -74,8 +70,8 @@
     "sourceContract": "typed-media-v2"
   },
   "rateLimit": {
-    "requestsPerMinute": 4,
-    "retryAfterMs": 15000
+    "requestsPerMinute": 6,
+    "retryAfterMs": 10000
   },
   "matching": {
     "algorithm": "fuzzy",
@@ -86,7 +82,7 @@
       "cacheNotifyUrl": "https://search.inkecho.duckdns.org/public/all/debrid-notify",
       "request": {
         "method": "POST",
-        "url": "https://search.inkecho.duckdns.org/public/all/search?debrid=direct&profile=best&client=ink-hosted&cacheBust=source-speed-v4&torboxTier=standard&titleStyle=clean&media=all&sources=annas%2Czlib%2Clibgenli%2Cstandardebooks%2Cgutendex%2Clibrivox&lang=en&languageMode=strict",
+        "url": "https://search.inkecho.duckdns.org/public/all/search?debrid=direct&profile=best&client=ink-hosted&cacheBust=source-speed-v4&torboxTier=standard&titleStyle=clean&media=all&sources=libgenli%2Cstandardebooks%2Cgutendex%2Clibrivox&lang=en&languageMode=strict",
         "timeout": 22000,
         "headers": {
           "Accept": "application/json",
@@ -215,7 +211,7 @@
       "cacheNotifyUrl": "https://search.inkecho.duckdns.org/public/all/debrid-notify",
       "request": {
         "method": "POST",
-        "url": "https://search.inkecho.duckdns.org/public/all/search?debrid=direct&profile=best&client=ink-hosted&cacheBust=source-speed-v4&torboxTier=standard&titleStyle=clean&media=all&sources=annas%2Czlib%2Clibgenli%2Cstandardebooks%2Cgutendex%2Clibrivox&lang=en&languageMode=strict",
+        "url": "https://search.inkecho.duckdns.org/public/all/search?debrid=direct&profile=best&client=ink-hosted&cacheBust=source-speed-v4&torboxTier=standard&titleStyle=clean&media=all&sources=libgenli%2Cstandardebooks%2Cgutendex%2Clibrivox&lang=en&languageMode=strict",
         "timeout": 22000,
         "headers": {
           "Accept": "application/json",
@@ -345,7 +341,7 @@
     "cacheNotifyUrl": "https://search.inkecho.duckdns.org/public/all/debrid-notify",
     "request": {
       "method": "POST",
-      "url": "https://search.inkecho.duckdns.org/public/all/search?debrid=direct&profile=best&client=ink-hosted&cacheBust=source-speed-v4&torboxTier=standard&titleStyle=clean&media=all&sources=annas%2Czlib%2Clibgenli%2Cstandardebooks%2Cgutendex%2Clibrivox&lang=en&languageMode=strict",
+      "url": "https://search.inkecho.duckdns.org/public/all/search?debrid=direct&profile=best&client=ink-hosted&cacheBust=source-speed-v4&torboxTier=standard&titleStyle=clean&media=all&sources=libgenli%2Cstandardebooks%2Cgutendex%2Clibrivox&lang=en&languageMode=strict",
       "timeout": 22000,
       "headers": {
         "Accept": "application/json",

@@ -34,15 +34,19 @@ test('server expansion preserves a requested audiobook within a mixed preset', (
 test('fast preset metadata reflects its actual profile', () => {
   assert.equal(makePreset(spec('fast-ebooks.json')).meta.coverageProfile, 'fast');
 });
-test('unverified downloads are never marked verified by preset overrides', () => {
-  assert.notEqual(makePreset(spec('mobilism.json')).meta.downloadVerified, true);
+test('no preset claims downloads it has not verified', () => {
+  for (const p of PRESETS) assert.notEqual(makePreset(p).meta?.downloadVerified, true);
 });
 
-test('the main bundle includes Z-Library without stale server preset overrides',()=>{
+test('the main bundle carries the direct ebook stack; walled or dead sources stay out',()=>{
   const p=makePreset(spec('all.json'));
   const url=new URL(p.search.request.url);
-  assert.ok(url.searchParams.get('sources').split(',').includes('zlib'));
+  const sources=url.searchParams.get('sources').split(',');
+  for(const s of ['libgenli','standardebooks','gutendex','librivox']) assert.ok(sources.includes(s),s+' missing from all.json');
+  assert.ok(!sources.includes('annas'),'annas shut down 2026-12-16');
+  assert.ok(!sources.includes('zlib'),'guest zlib is walled; Z-Library is served by the shared-access ebooks-zlib preset');
   assert.equal(url.searchParams.get('preset'),null);
   assert.equal(p.search.request.body.preset,undefined);
+  assert.ok(makePreset(spec('ebooks-zlib.json')).meta.sources.includes('zlib'));
 });
 test('unavailable Tokybook preset is removed',()=>{assert.equal(spec('audiobooks-tokyobook.json'),undefined);});

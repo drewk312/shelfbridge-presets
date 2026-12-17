@@ -55,14 +55,12 @@
     "preset": "ebooks-fr",
     "languageMode": "strict",
     "selectedSources": [
-      "annas",
       "zlib",
       "libgenli",
       "standardebooks",
       "gutendex"
     ],
     "sources": [
-      "annas",
       "zlib",
       "libgenli",
       "standardebooks",
@@ -83,7 +81,7 @@
       "cacheNotifyUrl": "https://search.inkecho.duckdns.org/public/ebook/debrid-notify",
       "request": {
         "method": "POST",
-        "url": "https://search.inkecho.duckdns.org/public/ebook/search?debrid=direct&profile=best&client=ink-hosted&cacheBust=source-speed-v4&torboxTier=standard&titleStyle=clean&preset=ebooks-fr&sources=annas%2Czlib%2Clibgenli%2Cstandardebooks%2Cgutendex&lang=fr&languageMode=strict",
+        "url": "https://search.inkecho.duckdns.org/public/ebook/search?debrid=direct&profile=best&client=ink-hosted&cacheBust=source-speed-v4&torboxTier=standard&titleStyle=clean&preset=ebooks-fr&sources=zlib%2Clibgenli%2Cstandardebooks%2Cgutendex&lang=fr&languageMode=strict",
         "timeout": 22000,
         "headers": {
           "Accept": "application/json",
@@ -213,7 +211,7 @@
       "cacheNotifyUrl": "https://search.inkecho.duckdns.org/public/ebook/debrid-notify",
       "request": {
         "method": "POST",
-        "url": "https://search.inkecho.duckdns.org/public/ebook/search?debrid=direct&profile=best&client=ink-hosted&cacheBust=source-speed-v4&torboxTier=standard&titleStyle=clean&preset=ebooks-fr&sources=annas%2Czlib%2Clibgenli%2Cstandardebooks%2Cgutendex&lang=fr&languageMode=strict",
+        "url": "https://search.inkecho.duckdns.org/public/ebook/search?debrid=direct&profile=best&client=ink-hosted&cacheBust=source-speed-v4&torboxTier=standard&titleStyle=clean&preset=ebooks-fr&sources=zlib%2Clibgenli%2Cstandardebooks%2Cgutendex&lang=fr&languageMode=strict",
         "timeout": 22000,
         "headers": {
           "Accept": "application/json",
@@ -344,7 +342,7 @@
     "cacheNotifyUrl": "https://search.inkecho.duckdns.org/public/ebook/debrid-notify",
     "request": {
       "method": "POST",
-      "url": "https://search.inkecho.duckdns.org/public/ebook/search?debrid=direct&profile=best&client=ink-hosted&cacheBust=source-speed-v4&torboxTier=standard&titleStyle=clean&preset=ebooks-fr&sources=annas%2Czlib%2Clibgenli%2Cstandardebooks%2Cgutendex&lang=fr&languageMode=strict",
+      "url": "https://search.inkecho.duckdns.org/public/ebook/search?debrid=direct&profile=best&client=ink-hosted&cacheBust=source-speed-v4&torboxTier=standard&titleStyle=clean&preset=ebooks-fr&sources=zlib%2Clibgenli%2Cstandardebooks%2Cgutendex&lang=fr&languageMode=strict",
       "timeout": 22000,
       "headers": {
         "Accept": "application/json",

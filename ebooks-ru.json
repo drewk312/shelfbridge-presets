@@ -3,7 +3,7 @@
   "kind": "search",
   "id": "shelfbridge-ebooks-ru-v1",
   "name": "ShelfBridge — Ebooks (Russian)",
-  "description": "Russian EPUB search across Z-Library and Anna's Archive.",
+  "description": "Russian EPUB search across Z-Library.",
   "trustLabel": "User Added",
   "icon": "https://i.ibb.co/wJ13Y1y/logo.png",
   "provides": [
@@ -54,13 +54,9 @@
     "searchArchitecture": "bounded-distinct-providers-v4",
     "preset": "ebooks-ru",
     "languageMode": "strict",
-    "selectedSources": [
-      "zlib",
-      "annas"
-    ],
+    "standaloneSource": "zlib",
     "sources": [
-      "zlib",
-      "annas"
+      "zlib"
     ],
     "sourceContract": "typed-media-v2",
     "formatTarget": "epub"
@@ -78,7 +74,7 @@
       "cacheNotifyUrl": "https://search.inkecho.duckdns.org/public/ebook/debrid-notify",
       "request": {
         "method": "POST",
-        "url": "https://search.inkecho.duckdns.org/public/ebook/search?debrid=direct&profile=best&client=ink-hosted&cacheBust=source-speed-v4&torboxTier=standard&titleStyle=clean&media=ebook&sources=zlib%2Cannas&lang=ru&languageMode=strict&format=epub",
+        "url": "https://search.inkecho.duckdns.org/public/ebook/search?debrid=direct&profile=best&client=ink-hosted&cacheBust=source-speed-v4&torboxTier=standard&titleStyle=clean&media=ebook&sources=zlib&lang=ru&languageMode=strict&format=epub",
         "timeout": 22000,
         "headers": {
           "Accept": "application/json",
@@ -208,7 +204,7 @@
       "cacheNotifyUrl": "https://search.inkecho.duckdns.org/public/ebook/debrid-notify",
       "request": {
         "method": "POST",
-        "url": "https://search.inkecho.duckdns.org/public/ebook/search?debrid=direct&profile=best&client=ink-hosted&cacheBust=source-speed-v4&torboxTier=standard&titleStyle=clean&media=ebook&sources=zlib%2Cannas&lang=ru&languageMode=strict&format=epub",
+        "url": "https://search.inkecho.duckdns.org/public/ebook/search?debrid=direct&profile=best&client=ink-hosted&cacheBust=source-speed-v4&torboxTier=standard&titleStyle=clean&media=ebook&sources=zlib&lang=ru&languageMode=strict&format=epub",
         "timeout": 22000,
         "headers": {
           "Accept": "application/json",
@@ -339,7 +335,7 @@
     "cacheNotifyUrl": "https://search.inkecho.duckdns.org/public/ebook/debrid-notify",
     "request": {
       "method": "POST",
-      "url": "https://search.inkecho.duckdns.org/public/ebook/search?debrid=direct&profile=best&client=ink-hosted&cacheBust=source-speed-v4&torboxTier=standard&titleStyle=clean&media=ebook&sources=zlib%2Cannas&lang=ru&languageMode=strict&format=epub",
+      "url": "https://search.inkecho.duckdns.org/public/ebook/search?debrid=direct&profile=best&client=ink-hosted&cacheBust=source-speed-v4&torboxTier=standard&titleStyle=clean&media=ebook&sources=zlib&lang=ru&languageMode=strict&format=epub",
       "timeout": 22000,
       "headers": {
         "Accept": "application/json",

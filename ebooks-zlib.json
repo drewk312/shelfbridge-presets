@@ -3,7 +3,7 @@
   "kind": "search",
   "id": "shelfbridge-ebooks-zlib-v1",
   "name": "ShelfBridge — Z-Library",
-  "description": "Z-Library search and downloads through the hosted backend. Also included in all.json and direct-ebooks.json.",
+  "description": "Z-Library search and downloads through the hosted backend shared-access door.",
   "trustLabel": "User Added",
   "icon": "https://i.ibb.co/wJ13Y1y/logo.png",
   "provides": [

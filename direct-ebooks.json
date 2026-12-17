@@ -3,7 +3,7 @@
   "kind": "search",
   "id": "shared-library-direct-ebooks-v1",
   "name": "ShelfBridge — Direct Ebooks",
-  "description": "English ebooks from Anna's Archive, Z-Library, LibGen, Standard Ebooks and Gutenberg. Downloads use the hosted backend.",
+  "description": "English ebooks from LibGen, Standard Ebooks and Gutenberg. Downloads use the hosted backend.",
   "trustLabel": "User Added",
   "icon": "https://i.ibb.co/wJ13Y1y/logo.png",
   "provides": [
@@ -55,15 +55,11 @@
     "preset": "direct-ebooks",
     "languageMode": "strict",
     "selectedSources": [
-      "annas",
-      "zlib",
       "libgenli",
       "standardebooks",
       "gutendex"
     ],
     "sources": [
-      "annas",
-      "zlib",
       "libgenli",
       "standardebooks",
       "gutenberg"
@@ -71,8 +67,8 @@
     "sourceContract": "typed-media-v2"
   },
   "rateLimit": {
-    "requestsPerMinute": 4,
-    "retryAfterMs": 15000
+    "requestsPerMinute": 6,
+    "retryAfterMs": 10000
   },
   "matching": {
     "algorithm": "fuzzy",
@@ -83,7 +79,7 @@
       "cacheNotifyUrl": "https://search.inkecho.duckdns.org/public/ebook/debrid-notify",
       "request": {
         "method": "POST",
-        "url": "https://search.inkecho.duckdns.org/public/ebook/search?debrid=direct&profile=best&client=ink-hosted&cacheBust=source-speed-v4&torboxTier=standard&titleStyle=clean&preset=direct-ebooks&sources=annas%2Czlib%2Clibgenli%2Cstandardebooks%2Cgutendex&lang=en&languageMode=strict",
+        "url": "https://search.inkecho.duckdns.org/public/ebook/search?debrid=direct&profile=best&client=ink-hosted&cacheBust=source-speed-v4&torboxTier=standard&titleStyle=clean&preset=direct-ebooks&sources=libgenli%2Cstandardebooks%2Cgutendex&lang=en&languageMode=strict",
         "timeout": 22000,
         "headers": {
           "Accept": "application/json",
@@ -213,7 +209,7 @@
       "cacheNotifyUrl": "https://search.inkecho.duckdns.org/public/ebook/debrid-notify",
       "request": {
         "method": "POST",
-        "url": "https://search.inkecho.duckdns.org/public/ebook/search?debrid=direct&profile=best&client=ink-hosted&cacheBust=source-speed-v4&torboxTier=standard&titleStyle=clean&preset=direct-ebooks&sources=annas%2Czlib%2Clibgenli%2Cstandardebooks%2Cgutendex&lang=en&languageMode=strict",
+        "url": "https://search.inkecho.duckdns.org/public/ebook/search?debrid=direct&profile=best&client=ink-hosted&cacheBust=source-speed-v4&torboxTier=standard&titleStyle=clean&preset=direct-ebooks&sources=libgenli%2Cstandardebooks%2Cgutendex&lang=en&languageMode=strict",
         "timeout": 22000,
         "headers": {
           "Accept": "application/json",
@@ -344,7 +340,7 @@
     "cacheNotifyUrl": "https://search.inkecho.duckdns.org/public/ebook/debrid-notify",
     "request": {
       "method": "POST",
-      "url": "https://search.inkecho.duckdns.org/public/ebook/search?debrid=direct&profile=best&client=ink-hosted&cacheBust=source-speed-v4&torboxTier=standard&titleStyle=clean&preset=direct-ebooks&sources=annas%2Czlib%2Clibgenli%2Cstandardebooks%2Cgutendex&lang=en&languageMode=strict",
+      "url": "https://search.inkecho.duckdns.org/public/ebook/search?debrid=direct&profile=best&client=ink-hosted&cacheBust=source-speed-v4&torboxTier=standard&titleStyle=clean&preset=direct-ebooks&sources=libgenli%2Cstandardebooks%2Cgutendex&lang=en&languageMode=strict",
       "timeout": 22000,
       "headers": {
         "Accept": "application/json",

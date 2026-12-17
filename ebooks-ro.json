@@ -3,7 +3,7 @@
   "kind": "search",
   "id": "shelfbridge-ebooks-ro-v1",
   "name": "ShelfBridge — Ebooks (Romanian)",
-  "description": "Romanian-language ebooks across Anna's, Z-Library and LibGen. Strict Romanian; other languages excluded.",
+  "description": "Romanian-language ebooks across Z-Library and LibGen. Strict Romanian; other languages excluded.",
   "trustLabel": "User Added",
   "icon": "https://i.ibb.co/wJ13Y1y/logo.png",
   "provides": [
@@ -55,14 +55,12 @@
     "preset": "ebooks-ro",
     "languageMode": "strict",
     "selectedSources": [
-      "annas",
       "zlib",
       "libgenli",
       "standardebooks",
       "gutendex"
     ],
     "sources": [
-      "annas",
       "zlib",
       "libgenli",
       "standardebooks",
@@ -83,7 +81,7 @@
       "cacheNotifyUrl": "https://search.inkecho.duckdns.org/public/ebook/debrid-notify",
       "request": {
         "method": "POST",
-        "url": "https://search.inkecho.duckdns.org/public/ebook/search?debrid=direct&profile=best&client=ink-hosted&cacheBust=source-speed-v4&torboxTier=standard&titleStyle=clean&preset=ebooks-ro&sources=annas%2Czlib%2Clibgenli%2Cstandardebooks%2Cgutendex&lang=ro&languageMode=strict",
+        "url": "https://search.inkecho.duckdns.org/public/ebook/search?debrid=direct&profile=best&client=ink-hosted&cacheBust=source-speed-v4&torboxTier=standard&titleStyle=clean&preset=ebooks-ro&sources=zlib%2Clibgenli%2Cstandardebooks%2Cgutendex&lang=ro&languageMode=strict",
         "timeout": 22000,
         "headers": {
           "Accept": "application/json",
@@ -213,7 +211,7 @@
       "cacheNotifyUrl": "https://search.inkecho.duckdns.org/public/ebook/debrid-notify",
       "request": {
         "method": "POST",
-        "url": "https://search.inkecho.duckdns.org/public/ebook/search?debrid=direct&profile=best&client=ink-hosted&cacheBust=source-speed-v4&torboxTier=standard&titleStyle=clean&preset=ebooks-ro&sources=annas%2Czlib%2Clibgenli%2Cstandardebooks%2Cgutendex&lang=ro&languageMode=strict",
+        "url": "https://search.inkecho.duckdns.org/public/ebook/search?debrid=direct&profile=best&client=ink-hosted&cacheBust=source-speed-v4&torboxTier=standard&titleStyle=clean&preset=ebooks-ro&sources=zlib%2Clibgenli%2Cstandardebooks%2Cgutendex&lang=ro&languageMode=strict",
         "timeout": 22000,
         "headers": {
           "Accept": "application/json",
@@ -344,7 +342,7 @@
     "cacheNotifyUrl": "https://search.inkecho.duckdns.org/public/ebook/debrid-notify",
     "request": {
       "method": "POST",
-      "url": "https://search.inkecho.duckdns.org/public/ebook/search?debrid=direct&profile=best&client=ink-hosted&cacheBust=source-speed-v4&torboxTier=standard&titleStyle=clean&preset=ebooks-ro&sources=annas%2Czlib%2Clibgenli%2Cstandardebooks%2Cgutendex&lang=ro&languageMode=strict",
+      "url": "https://search.inkecho.duckdns.org/public/ebook/search?debrid=direct&profile=best&client=ink-hosted&cacheBust=source-speed-v4&torboxTier=standard&titleStyle=clean&preset=ebooks-ro&sources=zlib%2Clibgenli%2Cstandardebooks%2Cgutendex&lang=ro&languageMode=strict",
       "timeout": 22000,
       "headers": {
         "Accept": "application/json",
