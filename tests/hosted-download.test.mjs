@@ -7,3 +7,10 @@ test('reviews exact hosted MD5 file routes for supported providers',()=>{
 test('does not trust arbitrary hosted paths',()=>{
  assert.throws(()=>reviewedUrl('https://search.inkecho.duckdns.org/admin','annas',{filePath:true}));
 });
+test('trusts the first-party Standard Ebooks proxy route only for standardebooks',()=>{
+ const u='https://search.inkecho.duckdns.org/dl/standardebooks/jane-austen/pride-and-prejudice/downloads/p-and-p.epub';
+ assert.equal(reviewedUrl(u,'standardebooks',{filePath:true}).hostname,'search.inkecho.duckdns.org');
+ assert.throws(()=>reviewedUrl(u,'libgenli',{filePath:true}));
+ assert.throws(()=>reviewedUrl('https://search.inkecho.duckdns.org/dl/standardebooks/../../etc/passwd','standardebooks',{filePath:true}));
+ assert.throws(()=>reviewedUrl('https://search.inkecho.duckdns.org/dl/standardebooks/a b.epub?x=1','standardebooks',{filePath:true}));
+});

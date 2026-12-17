@@ -129,6 +129,22 @@ function safeFailure(error) {
   return {reason:'network-error',error:'Probe network request failed'};
 }
 
+// Documented, externally caused conditions that are not source regressions.
+// A probe that PASSES always reports 'passed'; these only relabel failures so
+// the daily workflow does not cry wolf about permanently dead, walled or
+// coverage-limited sources. Prune entries as conditions change — each carries
+// its evidence date.
+const KNOWN_OUTAGES = {
+  annas: "Anna's Archive permanently shut down 2026-12-16 (enforcement); the shadow-library fallback answers rows under other source labels",
+  mobilism: "Cloudflare challenge blocks VPS egress (external, documented since Dec 2026)",
+  'zlib|en': "guest zlib catalog walled by DiamWall on this egress; shared access serves the dedicated sources=zlib&lang=any preset only",
+  'libgenli|en|ebook|kindle': "LibGen returned no mobi/azw/azw3 rows for kindle-format queries (verified across 8 titles, 2026-12-17)",
+};
+const knownOutageFor = (source, lang, media, format) =>
+  KNOWN_OUTAGES[[source, lang, media, format || ''].join('|')] ||
+  KNOWN_OUTAGES[[source, lang].join('|')] ||
+  KNOWN_OUTAGES[source];
+
 export async function runHealth({downloadCheck=true,all=false,only,fetchImpl=globalThis.fetch,paceMs}={}) {
   const checks=[], nextAllowed=new Map();
   for (const target of targetsFor({all,only})) {
@@ -145,11 +161,13 @@ export async function runHealth({downloadCheck=true,all=false,only,fetchImpl=glo
       checks.push({...base,status:'passed',search:'passed',resultCount,download,elapsedMs:Date.now()-started});
     } catch(error) {
       const failure=safeFailure(error);
-      checks.push({...base,status:failure.reason==='unreviewed' ? 'unverified' : 'failed',...failure,elapsedMs:Date.now()-started});
+      const outage=knownOutageFor(source,conf.lang,media,conf.format||'');
+      if(outage) checks.push({...base,status:'known-outage',reason:failure.reason,error:outage,elapsedMs:Date.now()-started});
+      else checks.push({...base,status:failure.reason==='unreviewed' ? 'unverified' : 'failed',...failure,elapsedMs:Date.now()-started});
     }
     nextAllowed.set(source,Date.now()+(paceMs ?? Math.ceil(60000/PROVIDERS[source].rpm)));
   }
-  const failed=checks.filter(c=>c.status!=='passed');
+  const failed=checks.filter(c=>c.status!=='passed' && c.status!=='known-outage');
   return {checkedAt:new Date().toISOString(),
     scope:'Source/media/language/format/profile canaries; HEAD is headers-only and magnets are syntax-only. Transfers and native apps are unverified.',
     probed:checks.length,failedSources:[...new Set(failed.map(c=>c.source))],
