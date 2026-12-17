@@ -198,6 +198,15 @@ export const PRESET_REGISTRY = {
     "audioFormat": "dolby-atmos",
     "audioVerification": "source"
   },
+  "audiobooks-full-cast": {
+    "sources": "audiobookbay",
+    "debrid": "torbox",
+    "profile": "best",
+    "lang": "en",
+    "languageMode": "strict",
+    "media": "audiobook",
+    "requireTag": "full-cast"
+  },
   "librivox-audiobooks": {
     "sources": "librivox",
     "debrid": "direct",
@@ -499,6 +508,7 @@ export const PRESET_ALIASES = {
   "shelfbridge-audiobooks-abb-v1": "audiobooks-abb",
   "shelfbridge-audiobooks-m4b-v1": "audiobooks-m4b",
   "shelfbridge-audiobooks-atmos-m4b-v1": "audiobooks-atmos-m4b",
+  "shelfbridge-audiobooks-full-cast-v1": "audiobooks-full-cast",
   "shelfbridge-librivox-audiobooks-v1": "librivox-audiobooks",
   "shelfbridge-magazines-v1": "magazines",
   "shelfbridge-manga-v1": "manga",

@@ -951,6 +951,44 @@
       }
     },
     {
+      "id": "shelfbridge-audiobooks-full-cast-v1",
+      "name": "ShelfBridge — Full-Cast Audiobooks",
+      "file": "audiobooks-full-cast.json",
+      "url": "https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/audiobooks-full-cast.json",
+      "sha256": "40bb59f15581939835b224944690335001eef936f6a83e261dc5f4f1f52c26ea",
+      "status": "pilot",
+      "contentTypes": [
+        "audiobook"
+      ],
+      "downloadMethod": "torbox",
+      "requiresDebrid": true,
+      "language": "en",
+      "languageMode": "strict",
+      "providers": [
+        "abb"
+      ],
+      "verification": {
+        "checkedOn": null,
+        "search": "pending",
+        "download": "unverified",
+        "continuousMonitoring": false
+      },
+      "compatibility": {
+        "lantern-and-leaf": {
+          "status": "not-tested"
+        },
+        "ink-and-echo": {
+          "status": "not-tested"
+        },
+        "bokumi": {
+          "status": "not-tested"
+        },
+        "manga-comics-app": {
+          "status": "not-tested"
+        }
+      }
+    },
+    {
       "id": "shelfbridge-librivox-audiobooks-v1",
       "name": "ShelfBridge — LibriVox Audiobook Archives",
       "file": "librivox-audiobooks.json",

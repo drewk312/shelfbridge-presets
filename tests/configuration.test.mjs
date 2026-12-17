@@ -50,3 +50,12 @@ test('the main bundle carries the direct ebook stack; walled or dead sources sta
   assert.ok(makePreset(spec('ebooks-zlib.json')).meta.sources.includes('zlib'));
 });
 test('unavailable Tokybook preset is removed',()=>{assert.equal(spec('audiobooks-tokyobook.json'),undefined);});
+test('the full-cast preset carries the requireTag contract end to end',()=>{
+  const p=makePreset(spec('audiobooks-full-cast.json'));
+  const url=new URL(p.search.request.url);
+  assert.equal(url.searchParams.get('requireTag'),'full-cast');
+  assert.equal(p.search.request.body.requireTag,'full-cast');
+  assert.equal(p.meta.requireTag,'full-cast');
+  assert.deepEqual(p.meta.sources,['abb']);
+  assert.equal(url.searchParams.get('sources'),'audiobookbay');
+});

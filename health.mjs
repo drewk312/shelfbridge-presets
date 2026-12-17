@@ -63,7 +63,7 @@ function targetsFor({all,only}) {
       if (only && !only.includes(source)) continue;
       const cfg = PROVIDERS[source];
       const media = cfg.media==='all' ? conf.media : cfg.media;
-      const key = [source,conf.lang,media,conf.format || '',conf.audioFormat || '',conf.profile].join('|');
+      const key = [source,conf.lang,media,conf.format || '',conf.audioFormat || '',conf.profile,conf.requireTag || ''].join('|');
       if (!targets.has(key)) targets.set(key,{source,spec,conf,media});
     }
   }
@@ -85,7 +85,7 @@ async function searchProbe(target,fetchImpl) {
   // index, shonen manga on an adult manhwa catalogue) would fail the probe
   // even while the source is healthy.
   const presetMedia = conf.media || media;
-  const canaryOverride = PROVIDERS[source].canary && (PROVIDERS[source].canary[`${presetMedia}|${conf.format || ''}|${conf.audioFormat || ''}`] || PROVIDERS[source].canary[presetMedia] || PROVIDERS[source].canary[media]);
+  const canaryOverride = PROVIDERS[source].canary && (PROVIDERS[source].canary[`${presetMedia}|${conf.format || ''}|${conf.audioFormat || ''}|${conf.requireTag || ''}`] || PROVIDERS[source].canary[`${presetMedia}|${conf.format || ''}|${conf.audioFormat || ''}`] || PROVIDERS[source].canary[presetMedia] || PROVIDERS[source].canary[media]);
   const title = canaryOverride || (['comic','comics','manga'].includes(media) ? 'One Piece'
     : media==='magazine' ? 'Science' : media==='webnovel' ? 'Mother of Learning' : 'Frankenstein');
   const body = {...request.body,title,author:!canaryOverride && title==='Frankenstein' && conf.lang==='en' ? 'Mary Shelley' : '',contentType:canaryOverride ? presetMedia : media,limit:3};
