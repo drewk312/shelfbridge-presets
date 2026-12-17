@@ -33,7 +33,7 @@ export const PRESET_REGISTRY = {
     "media": "ebook"
   },
   "ebooks-kindle": {
-    "sources": "annas,zlib,libgenli,standardebooks,gutendex",
+    "sources": "annas,zlib,libgenli,standardebooks",
     "debrid": "direct",
     "profile": "best",
     "lang": "en",
@@ -139,7 +139,7 @@ export const PRESET_REGISTRY = {
     "media": "ebook"
   },
   "audiobooks": {
-    "sources": "audiobookbay,knaben",
+    "sources": "audiobookbay",
     "debrid": "torbox",
     "profile": "best",
     "lang": "en",
@@ -147,7 +147,7 @@ export const PRESET_REGISTRY = {
     "media": "audiobook"
   },
   "audiobooks-ro": {
-    "sources": "audiobookbay,knaben",
+    "sources": "audiobookbay",
     "debrid": "torbox",
     "profile": "best",
     "lang": "ro",
@@ -155,7 +155,7 @@ export const PRESET_REGISTRY = {
     "media": "audiobook"
   },
   "audiobooks-ar": {
-    "sources": "audiobookbay,knaben",
+    "sources": "audiobookbay",
     "debrid": "torbox",
     "profile": "best",
     "lang": "ar",
@@ -247,7 +247,7 @@ export const PRESET_REGISTRY = {
     "media": "all"
   },
   "manga": {
-    "sources": "nyaa,knaben",
+    "sources": "nyaa",
     "debrid": "torbox",
     "profile": "best",
     "lang": "any",
@@ -265,7 +265,7 @@ export const PRESET_REGISTRY = {
     "comicShelf": "comics"
   },
   "comics-manga": {
-    "sources": "nyaa,knaben",
+    "sources": "nyaa",
     "debrid": "torbox",
     "profile": "best",
     "lang": "any",

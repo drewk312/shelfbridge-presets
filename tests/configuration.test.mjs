@@ -20,7 +20,7 @@ for (const [file, lang, mode] of [
   });
 }
 test('manga routing never adds an undeclared provider', () => {
-  assert.equal(PRESET_REGISTRY.manga.sources, 'nyaa,knaben');
+  assert.equal(PRESET_REGISTRY.manga.sources, 'nyaa');
 });
 test('format targets survive server preset expansion', () => {
   const r = applyPresetToUrl(new URL('https://example.test/search?preset=ebooks-pdf'), {});

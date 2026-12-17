@@ -3,7 +3,7 @@
   "kind": "search",
   "id": "shelfbridge-audiobooks-ar-v1",
   "name": "ShelfBridge — Audiobooks (Arabic)",
-  "description": "Arabic audiobook torrents from AudioBookBay and Knaben. Results require confirmed Arabic metadata.",
+  "description": "Arabic audiobook torrents from AudioBookBay. Results require confirmed Arabic metadata.",
   "trustLabel": "User Added",
   "icon": "https://i.ibb.co/wJ13Y1y/logo.png",
   "provides": [
@@ -55,13 +55,9 @@
     "searchArchitecture": "bounded-distinct-providers-v4",
     "preset": "audiobooks-ar",
     "languageMode": "strict",
-    "selectedSources": [
-      "audiobookbay",
-      "knaben"
-    ],
+    "standaloneSource": "audiobookbay",
     "sources": [
-      "abb",
-      "knaben"
+      "abb"
     ],
     "sourceContract": "typed-media-v2"
   },
@@ -78,7 +74,7 @@
       "cacheNotifyUrl": "https://search.inkecho.duckdns.org/public/audiobook/debrid-notify",
       "request": {
         "method": "POST",
-        "url": "https://search.inkecho.duckdns.org/public/audiobook/search?debrid=torbox&profile=best&client=ink-hosted&cacheBust=source-speed-v4&torboxTier=standard&titleStyle=clean&media=audiobook&sources=audiobookbay%2Cknaben&lang=ar&languageMode=strict",
+        "url": "https://search.inkecho.duckdns.org/public/audiobook/search?debrid=torbox&profile=best&client=ink-hosted&cacheBust=source-speed-v4&torboxTier=standard&titleStyle=clean&media=audiobook&sources=audiobookbay&lang=ar&languageMode=strict",
         "timeout": 22000,
         "headers": {
           "Accept": "application/json",
@@ -207,7 +203,7 @@
       "cacheNotifyUrl": "https://search.inkecho.duckdns.org/public/audiobook/debrid-notify",
       "request": {
         "method": "POST",
-        "url": "https://search.inkecho.duckdns.org/public/audiobook/search?debrid=torbox&profile=best&client=ink-hosted&cacheBust=source-speed-v4&torboxTier=standard&titleStyle=clean&media=audiobook&sources=audiobookbay%2Cknaben&lang=ar&languageMode=strict",
+        "url": "https://search.inkecho.duckdns.org/public/audiobook/search?debrid=torbox&profile=best&client=ink-hosted&cacheBust=source-speed-v4&torboxTier=standard&titleStyle=clean&media=audiobook&sources=audiobookbay&lang=ar&languageMode=strict",
         "timeout": 22000,
         "headers": {
           "Accept": "application/json",
@@ -337,7 +333,7 @@
     "cacheNotifyUrl": "https://search.inkecho.duckdns.org/public/audiobook/debrid-notify",
     "request": {
       "method": "POST",
-      "url": "https://search.inkecho.duckdns.org/public/audiobook/search?debrid=torbox&profile=best&client=ink-hosted&cacheBust=source-speed-v4&torboxTier=standard&titleStyle=clean&media=audiobook&sources=audiobookbay%2Cknaben&lang=ar&languageMode=strict",
+      "url": "https://search.inkecho.duckdns.org/public/audiobook/search?debrid=torbox&profile=best&client=ink-hosted&cacheBust=source-speed-v4&torboxTier=standard&titleStyle=clean&media=audiobook&sources=audiobookbay&lang=ar&languageMode=strict",
       "timeout": 22000,
       "headers": {
         "Accept": "application/json",

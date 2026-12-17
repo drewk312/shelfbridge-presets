@@ -42,7 +42,7 @@ The sections below contain pilot presets for testing. Source availability can ch
 | [direct-ebooks.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/direct-ebooks.json) | Anna's Archive, Z-Library, LibGen, Standard Ebooks, Project Gutenberg | en | Direct |
 | [fast-ebooks.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/fast-ebooks.json) | Anna's Archive, LibGen | en | Direct |
 | [public-domain-ebooks.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/public-domain-ebooks.json) | Standard Ebooks, Project Gutenberg | en | Direct |
-| [ebooks-kindle.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/ebooks-kindle.json) | Anna's Archive, Z-Library, LibGen, Standard Ebooks, Project Gutenberg | en | Direct |
+| [ebooks-kindle.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/ebooks-kindle.json) | Anna's Archive, Z-Library, LibGen, Standard Ebooks | en | Direct |
 | [ebooks-pdf.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/ebooks-pdf.json) | Anna's Archive, Z-Library, LibGen | en | Direct |
 | [ebooks-annas.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/ebooks-annas.json) | Anna's Archive | en | Direct |
 | [ebooks-zlib.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/ebooks-zlib.json) | Z-Library | any | Direct |
@@ -62,7 +62,7 @@ The sections below contain pilot presets for testing. Source availability can ch
 
 | JSON preset | Sources | Language | Access |
 | --- | --- | --- | --- |
-| [audiobooks.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/audiobooks.json) | AudioBookBay, Knaben | en | Torrent resolver |
+| [audiobooks.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/audiobooks.json) | AudioBookBay | en | Torrent resolver |
 | [audiobooks-any.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/audiobooks-any.json) | AudioBookBay, Knaben | any | Torrent resolver |
 | [fast-audiobooks.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/fast-audiobooks.json) | AudioBookBay | en | Torrent resolver |
 | [audiobooks-abb.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/audiobooks-abb.json) | AudioBookBay | any | Torrent resolver |
@@ -77,9 +77,9 @@ The sections below contain pilot presets for testing. Source availability can ch
 
 | JSON preset | Sources | Language | Access |
 | --- | --- | --- | --- |
-| [manga.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/manga.json) | Nyaa, Knaben | any | Torrent resolver |
+| [manga.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/manga.json) | Nyaa | any | Torrent resolver |
 | [comics.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/comics.json) | GetComics | any | Direct |
-| [comics-manga.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/comics-manga.json) | Nyaa, Knaben | any | Torrent resolver |
+| [comics-manga.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/comics-manga.json) | Nyaa | any | Torrent resolver |
 | [manga-mangapill.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/manga-mangapill.json) | MangaPill | any | Direct |
 | [manga-mangapark.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/manga-mangapark.json) | MangaPark | any | Direct |
 | [manga-tcbscans.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/manga-tcbscans.json) | TCB Scans | any | Direct |
@@ -116,8 +116,8 @@ Backend or download support is unconfirmed for these candidates.
 | [ebooks-de.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/ebooks-de.json) | Anna's Archive, Z-Library, LibGen, Standard Ebooks, Project Gutenberg | de | Direct |
 | [ebooks-ro.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/ebooks-ro.json) | Anna's Archive, Z-Library, LibGen, Standard Ebooks, Project Gutenberg | ro | Direct |
 | [ebooks-ar.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/ebooks-ar.json) | Anna's Archive, Z-Library, LibGen, Standard Ebooks, Project Gutenberg | ar | Direct |
-| [audiobooks-ro.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/audiobooks-ro.json) | AudioBookBay, Knaben | ro | Torrent resolver |
-| [audiobooks-ar.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/audiobooks-ar.json) | AudioBookBay, Knaben | ar | Torrent resolver |
+| [audiobooks-ro.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/audiobooks-ro.json) | AudioBookBay | ro | Torrent resolver |
+| [audiobooks-ar.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/audiobooks-ar.json) | AudioBookBay | ar | Torrent resolver |
 | [mobilism-ro.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/mobilism-ro.json) | Mobilism | ro | Direct |
 | [mobilism-ar.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/mobilism-ar.json) | Mobilism | ar | Direct |
 | [audiobooks-golden.json](https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/audiobooks-golden.json) | Golden Audiobooks | any | Direct |

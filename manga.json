@@ -3,7 +3,7 @@
   "kind": "search",
   "id": "shelfbridge-manga-v1",
   "name": "ShelfBridge — Manga",
-  "description": "Manga, manhwa and manhua as CBZ/CBR torrents from Nyaa Literature and Knaben. Needs TorBox (or compatible debrid) and a comic reader.",
+  "description": "Manga, manhwa and manhua as CBZ/CBR torrents from Nyaa Literature. Needs TorBox (or compatible debrid) and a comic reader.",
   "trustLabel": "User Added",
   "icon": "https://i.ibb.co/wJ13Y1y/logo.png",
   "provides": [
@@ -55,13 +55,9 @@
     "searchArchitecture": "bounded-distinct-providers-v4",
     "preset": "manga",
     "languageMode": "any",
-    "selectedSources": [
-      "nyaa",
-      "knaben"
-    ],
+    "standaloneSource": "nyaa",
     "sources": [
-      "nyaa",
-      "knaben"
+      "nyaa"
     ],
     "sourceContract": "typed-media-v2"
   },
@@ -78,7 +74,7 @@
       "cacheNotifyUrl": "https://search.inkecho.duckdns.org/public/ebook/debrid-notify",
       "request": {
         "method": "POST",
-        "url": "https://search.inkecho.duckdns.org/public/ebook/search?debrid=torbox&profile=best&client=ink-hosted&cacheBust=comics-preset-resolve-v1&torboxTier=standard&titleStyle=clean&media=comics&sources=nyaa%2Cknaben&lang=any&languageMode=any&comicShelf=manga",
+        "url": "https://search.inkecho.duckdns.org/public/ebook/search?debrid=torbox&profile=best&client=ink-hosted&cacheBust=comics-preset-resolve-v1&torboxTier=standard&titleStyle=clean&media=comics&sources=nyaa&lang=any&languageMode=any&comicShelf=manga",
         "timeout": 30000,
         "headers": {
           "Accept": "application/json",
@@ -209,7 +205,7 @@
       "cacheNotifyUrl": "https://search.inkecho.duckdns.org/public/ebook/debrid-notify",
       "request": {
         "method": "POST",
-        "url": "https://search.inkecho.duckdns.org/public/ebook/search?debrid=torbox&profile=best&client=ink-hosted&cacheBust=comics-preset-resolve-v1&torboxTier=standard&titleStyle=clean&media=comics&sources=nyaa%2Cknaben&lang=any&languageMode=any&comicShelf=manga",
+        "url": "https://search.inkecho.duckdns.org/public/ebook/search?debrid=torbox&profile=best&client=ink-hosted&cacheBust=comics-preset-resolve-v1&torboxTier=standard&titleStyle=clean&media=comics&sources=nyaa&lang=any&languageMode=any&comicShelf=manga",
         "timeout": 30000,
         "headers": {
           "Accept": "application/json",
@@ -341,7 +337,7 @@
     "cacheNotifyUrl": "https://search.inkecho.duckdns.org/public/ebook/debrid-notify",
     "request": {
       "method": "POST",
-      "url": "https://search.inkecho.duckdns.org/public/ebook/search?debrid=torbox&profile=best&client=ink-hosted&cacheBust=comics-preset-resolve-v1&torboxTier=standard&titleStyle=clean&media=comics&sources=nyaa%2Cknaben&lang=any&languageMode=any&comicShelf=manga",
+      "url": "https://search.inkecho.duckdns.org/public/ebook/search?debrid=torbox&profile=best&client=ink-hosted&cacheBust=comics-preset-resolve-v1&torboxTier=standard&titleStyle=clean&media=comics&sources=nyaa&lang=any&languageMode=any&comicShelf=manga",
       "timeout": 30000,
       "headers": {
         "Accept": "application/json",

@@ -176,7 +176,7 @@
       "name": "ShelfBridge — Kindle formats",
       "file": "ebooks-kindle.json",
       "url": "https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/ebooks-kindle.json",
-      "sha256": "81f9cf31f5c016072bb48b32acd4aaa6c81909b9993b5bc6b25a6067803c0f67",
+      "sha256": "f749cf4625a30eebf511d856e6a114ec214791a8a3f81e9c46e3cde5d5bdd089",
       "status": "pilot",
       "contentTypes": [
         "ebook"
@@ -189,8 +189,7 @@
         "annas",
         "zlib",
         "libgenli",
-        "standardebooks",
-        "gutenberg"
+        "standardebooks"
       ],
       "format": "kindle",
       "verification": {
@@ -702,7 +701,7 @@
       "name": "ShelfBridge — Audiobooks",
       "file": "audiobooks.json",
       "url": "https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/audiobooks.json",
-      "sha256": "3a4f5d04c46efa519a8db73413365efdd66651f5efa3c85b7b13bfd7c0732acf",
+      "sha256": "64157257c5a6ecffc73afadff89c9e44eb230e716c5e4af4f4c9a1ee81a9ac83",
       "status": "pilot",
       "contentTypes": [
         "audiobook"
@@ -712,8 +711,7 @@
       "language": "en",
       "languageMode": "strict",
       "providers": [
-        "abb",
-        "knaben"
+        "abb"
       ],
       "verification": {
         "checkedOn": null,
@@ -741,7 +739,7 @@
       "name": "ShelfBridge — Audiobooks (Romanian)",
       "file": "audiobooks-ro.json",
       "url": "https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/audiobooks-ro.json",
-      "sha256": "49dd0946fbab35d5ddb2336162d04742049f0c06ba54e32d111e256648c1d4d4",
+      "sha256": "eea8055ed9af09d75a3d9cdcbd9877638b2f1065713deadbc19b72e3ee2b1cbc",
       "status": "candidate",
       "contentTypes": [
         "audiobook"
@@ -751,8 +749,7 @@
       "language": "ro",
       "languageMode": "strict",
       "providers": [
-        "abb",
-        "knaben"
+        "abb"
       ],
       "verification": {
         "checkedOn": null,
@@ -780,7 +777,7 @@
       "name": "ShelfBridge — Audiobooks (Arabic)",
       "file": "audiobooks-ar.json",
       "url": "https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/audiobooks-ar.json",
-      "sha256": "dc4f9aad9e2f89e8db9ad705af1cde3937b1edd1a7e8a9ab0dad71f23021d188",
+      "sha256": "80ee0a776ce964bbb10756ba5691231ee137ded5d2b93fb204c8ad15b88b6b7c",
       "status": "candidate",
       "contentTypes": [
         "audiobook"
@@ -790,8 +787,7 @@
       "language": "ar",
       "languageMode": "strict",
       "providers": [
-        "abb",
-        "knaben"
+        "abb"
       ],
       "verification": {
         "checkedOn": null,
@@ -1205,7 +1201,7 @@
       "name": "ShelfBridge — Manga",
       "file": "manga.json",
       "url": "https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/manga.json",
-      "sha256": "1dd576c270b9719e42b41947d191b4bb5b52aa55770d8d044a67a054fe4026c3",
+      "sha256": "332b582d8ba42e2e3630276ad860c971b3ea5217af073898db0204f02544eec5",
       "status": "pilot",
       "contentTypes": [
         "manga"
@@ -1215,8 +1211,7 @@
       "language": "any",
       "languageMode": "any",
       "providers": [
-        "nyaa",
-        "knaben"
+        "nyaa"
       ],
       "verification": {
         "checkedOn": null,
@@ -1282,7 +1277,7 @@
       "name": "ShelfBridge — Comics + Manga",
       "file": "comics-manga.json",
       "url": "https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/comics-manga.json",
-      "sha256": "63bb5c10fd33480fea2feca45d7aa594e47551e814123121f717edb4f96be8e0",
+      "sha256": "246481b03a80488c2d96d52a5c049407ba0506860cffa2c51f69c5f793100b80",
       "status": "pilot",
       "contentTypes": [
         "comic",
@@ -1293,8 +1288,7 @@
       "language": "any",
       "languageMode": "any",
       "providers": [
-        "nyaa",
-        "knaben"
+        "nyaa"
       ],
       "verification": {
         "checkedOn": null,
