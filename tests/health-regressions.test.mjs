@@ -59,6 +59,10 @@ test('format-specific probes reject a different file format',()=>{
 test('media-specific probes reject contradictory media metadata',()=>{
   assert.throws(()=>validateProbe({results:[{...row,mediaType:'audiobook'}]},'standardebooks','en',{media:'ebook'}),/media/i);
 });
+test('media metadata comparison is case-insensitive across backends',()=>{
+  assert.equal(validateProbe({results:[{...row,mediaType:'EBOOK'}]},'standardebooks','en',{media:'ebook'}),1);
+  assert.equal(validateProbe({results:[{...row,mediaType:'COMICS'}]},'standardebooks','en',{media:'comic'}),1);
+});
 test('Atmos probes require an explicit source-reported audio label',()=>{
   const audio={source:'abb',language:'English',downloadService:'torbox',fileType:'m4b',magnetUrl:'magnet:?xt=urn:btih:0123456789abcdef0123456789abcdef01234567'};
   assert.throws(()=>validateProbe({results:[audio]},'abb','en',{media:'audiobook',format:'m4b',audioFormat:'dolby-atmos'}),/audio/i);
