@@ -85,7 +85,7 @@ async function searchProbe(target,fetchImpl) {
   // index, shonen manga on an adult manhwa catalogue) would fail the probe
   // even while the source is healthy.
   const presetMedia = conf.media || media;
-  const canaryOverride = PROVIDERS[source].canary && (PROVIDERS[source].canary[presetMedia] || PROVIDERS[source].canary[media]);
+  const canaryOverride = PROVIDERS[source].canary && (PROVIDERS[source].canary[`${presetMedia}|${conf.format || ''}|${conf.audioFormat || ''}`] || PROVIDERS[source].canary[presetMedia] || PROVIDERS[source].canary[media]);
   const title = canaryOverride || (['comic','comics','manga'].includes(media) ? 'One Piece'
     : media==='magazine' ? 'Science' : media==='webnovel' ? 'Mother of Learning' : 'Frankenstein');
   const body = {...request.body,title,author:!canaryOverride && title==='Frankenstein' && conf.lang==='en' ? 'Mary Shelley' : '',contentType:canaryOverride ? presetMedia : media,limit:3};
