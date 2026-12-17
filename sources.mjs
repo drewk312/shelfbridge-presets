@@ -2,7 +2,7 @@
 // Rate limits are derived from the slowest member provider, never set by hand.
 
 export const PROVIDERS = {
- mangapark:{label:'MangaPark',media:'manga',method:'direct',rpm:6,rowSource:'mangapark',hosts:['search.inkecho.duckdns.org'],pathPattern:'^/dl/mangapark/[A-Za-z0-9_-]+[.]cbz$',fileType:'cbz'},
+ mangapark:{label:'MangaPark',media:'manga',method:'direct',rpm:6,rowSource:'mangapark',hosts:['search.inkecho.duckdns.org'],pathPattern:'^/dl/mangapark/[A-Za-z0-9_-]+[.]cbz$',fileType:'cbz',canary:{comics:'Kill My Love'}},
  mangapill:{label:'MangaPill',media:'manga',method:'direct',rpm:6,rowSource:'mangapill',hosts:['search.inkecho.duckdns.org'],pathPattern:'^/dl/mangapill/[0-9-]+/[a-z0-9.-]+[.]cbz$',fileType:'cbz'},
   tcbscans: {label:'TCB Scans',media:'manga',method:'direct',rpm:6,rowSource:'tcbscans',hosts:['search.inkecho.duckdns.org'],pathPattern:'^/dl/tcb/[0-9]+/[a-z0-9.-]+[.]cbz$',fileType:'cbz'},
   torrentcsv: { label: 'TorrentCSV', media: 'ebook', method: 'torbox', rpm: 10, rowSource: 'torrentcsv', hosts: null, pathPattern: null, fileType: null },
@@ -21,7 +21,7 @@ export const PROVIDERS = {
    comick: { label: 'Comick', media: 'manga', method: 'direct', rpm: 6, rowSource: 'comick', hosts: ['search.inkecho.duckdns.org'], pathPattern: '^/dl/comick/[a-z0-9-]+/[A-Za-z0-9]+-chapter-[0-9.]+-[a-z]{2}[.]cbz$', fileType: 'cbz' },
    weebcentral: { label: 'WeebCentral', media: 'manga', method: 'direct', rpm: 6, rowSource: 'weebcentral', hosts: ['search.inkecho.duckdns.org'], pathPattern: '^/dl/weebcentral/[A-Z0-9]{10,}[.]cbz$', fileType: 'cbz' },
   getcomics: { label: 'GetComics', media: 'comic', method: 'direct', rpm: 8, rowSource: 'getcomics', hosts: ['getcomics.org'], pathPattern: null, fileType: null },
-  nyaa: { label: 'Nyaa', media: 'manga', method: 'torbox', rpm: 10, rowSource: 'nyaa', hosts: ['nyaa.si'], pathPattern: null, fileType: null },
+  nyaa: { label: 'Nyaa', media: 'all', method: 'torbox', rpm: 10, rowSource: 'nyaa', hosts: ['nyaa.si'], pathPattern: null, fileType: null, canary: { ebook: 'Otherside Picnic' } },
   knaben: { label: 'Knaben', media: 'all', method: 'torbox', rpm: 10, rowSource: 'knaben', hosts: null, pathPattern: null, fileType: null },
   dbooks: { label: 'DBooks', media: 'ebook', method: 'direct', rpm: 8, rowSource: 'dbooks', hosts: null, pathPattern: null, fileType: null },
   goldenaudiobooks: { label: 'Golden Audiobooks', media: 'audiobook', method: 'direct', rpm: 8, rowSource: 'goldenaudiobooks', hosts: null, pathPattern: null, fileType: null },
