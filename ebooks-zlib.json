@@ -1,11 +1,12 @@
 {
   "schemaVersion": "1.0.0",
   "kind": "search",
-  "id": "shelfbridge-ebooks-zlib-v1",
-  "name": "ShelfBridge — Z-Library",
-  "description": "Z-Library search and downloads through the hosted backend shared-access door.",
+  "id": "zlib-guest-v1",
+  "name": "ShelfBridge — Books with Z-Library fallback options",
+  "version": "1.4.0",
+  "description": "Combined links try a public Z-Library file when you download and switch to the named alternative if unavailable. Direct alternatives are listed separately. Combined links expire after 30 minutes.",
   "trustLabel": "User Added",
-  "icon": "https://i.ibb.co/wJ13Y1y/logo.png",
+  "lawfulNote": "User is responsible for the index and content they access.",
   "provides": [
     "source",
     "search"
@@ -17,48 +18,20 @@
   "debrid": "direct",
   "debridChoice": "direct",
   "debridServices": [
-    "direct",
-    "realdebrid",
-    "torbox"
+    "direct"
   ],
   "selectedDebridService": "direct",
   "downloadService": "direct",
   "resolverCompatibility": {
     "normalResults": [
-      "direct",
-      "realdebrid",
-      "torbox"
+      "direct"
     ],
     "torrentResults": [],
     "directResults": [
-      "direct",
-      "realdebrid",
-      "torbox"
+      "direct"
     ],
     "usenetResults": [],
-    "note": "Direct downloads through the hosted backend."
-  },
-  "discover": {
-    "sections": []
-  },
-  "meta": {
-    "builtAt": "2026-11-02T00:00:00.000Z",
-    "builder": "ShelfBridge build.mjs",
-    "language": "any",
-    "torboxTier": "standard",
-    "coverageProfile": "best",
-    "resultLimit": 60,
-    "requestTimeout": 22000,
-    "titleStyle": "clean",
-    "hostedProviderUrl": "https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/ebooks-zlib.json",
-    "searchArchitecture": "bounded-distinct-providers-v4",
-    "preset": "ebooks-zlib",
-    "languageMode": "any",
-    "standaloneSource": "zlib",
-    "sources": [
-      "zlib"
-    ],
-    "sourceContract": "typed-media-v2"
+    "note": "Direct Project Gutenberg, Internet Archive, LibGen.li or Anna's Archive files when available."
   },
   "rateLimit": {
     "requestsPerMinute": 4,
@@ -70,11 +43,10 @@
   },
   "adapters": {
     "source": {
-      "cacheNotifyUrl": "https://search.inkecho.duckdns.org/public/ebook/debrid-notify",
       "request": {
         "method": "POST",
-        "url": "https://search.inkecho.duckdns.org/public/ebook/search?debrid=direct&profile=best&client=ink-hosted&cacheBust=source-speed-v4&torboxTier=standard&titleStyle=clean&media=ebook&sources=zlib&lang=any&languageMode=any",
-        "timeout": 22000,
+        "url": "https://search.inkecho.duckdns.org/zlib-guest/search",
+        "timeout": 38000,
         "headers": {
           "Accept": "application/json",
           "Content-Type": "application/json"
@@ -82,7 +54,7 @@
         "body": {
           "title": "{TITLE}",
           "author": "{AUTHOR}",
-          "limit": 60,
+          "limit": 25,
           "contentType": "ebook"
         }
       },
@@ -199,11 +171,10 @@
       }
     },
     "search": {
-      "cacheNotifyUrl": "https://search.inkecho.duckdns.org/public/ebook/debrid-notify",
       "request": {
         "method": "POST",
-        "url": "https://search.inkecho.duckdns.org/public/ebook/search?debrid=direct&profile=best&client=ink-hosted&cacheBust=source-speed-v4&torboxTier=standard&titleStyle=clean&media=ebook&sources=zlib&lang=any&languageMode=any",
-        "timeout": 22000,
+        "url": "https://search.inkecho.duckdns.org/zlib-guest/search",
+        "timeout": 38000,
         "headers": {
           "Accept": "application/json",
           "Content-Type": "application/json"
@@ -211,7 +182,7 @@
         "body": {
           "title": "{TITLE}",
           "author": "{AUTHOR}",
-          "limit": 60,
+          "limit": 25,
           "contentType": "ebook"
         }
       },
@@ -329,11 +300,10 @@
     }
   },
   "search": {
-    "cacheNotifyUrl": "https://search.inkecho.duckdns.org/public/ebook/debrid-notify",
     "request": {
       "method": "POST",
-      "url": "https://search.inkecho.duckdns.org/public/ebook/search?debrid=direct&profile=best&client=ink-hosted&cacheBust=source-speed-v4&torboxTier=standard&titleStyle=clean&media=ebook&sources=zlib&lang=any&languageMode=any",
-      "timeout": 22000,
+      "url": "https://search.inkecho.duckdns.org/zlib-guest/search",
+      "timeout": 38000,
       "headers": {
         "Accept": "application/json",
         "Content-Type": "application/json"
@@ -341,7 +311,7 @@
       "body": {
         "title": "{TITLE}",
         "author": "{AUTHOR}",
-        "limit": 60,
+        "limit": 25,
         "contentType": "ebook"
       }
     },
@@ -457,7 +427,38 @@
       }
     }
   },
+  "meta": {
+    "builder": "zlib-guest",
+    "language": "any",
+    "coverageProfile": "best",
+    "resultLimit": 25,
+    "requestTimeout": 38000,
+    "titleStyle": "clean",
+    "searchArchitecture": "zlib-guest-v1",
+    "selectedSources": [
+      "zlib",
+      "libgenli",
+      "annas",
+      "archiveorg",
+      "gutendex"
+    ],
+    "hostedProviderUrl": "https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/ebooks-zlib.json",
+    "debrid": "direct",
+    "sourceContract": "typed-media-v2",
+    "sources": [
+      "zlib",
+      "libgenli",
+      "annas",
+      "archiveorg",
+      "gutendex"
+    ],
+    "languageMode": "any"
+  },
   "hostedProviderUrl": "https://raw.githubusercontent.com/drewk312/shelfbridge-presets/main/ebooks-zlib.json",
+  "discover": {
+    "sections": []
+  },
+  "icon": "https://i.ibb.co/wJ13Y1y/logo.png",
   "excludeTerms": [
     "1080p",
     "2160p",
