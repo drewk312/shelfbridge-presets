@@ -1,0 +1,29 @@
+{
+  "kind": "metadata",
+  "id": "my-provider",
+  "name": "My Provider",
+  "description": "Catalog metadata for my private library.",
+  "trustLabel": "Private",
+  "lawfulNote": "Only use this with catalogs you are allowed to access.",
+  "capabilities": {
+    "search": true
+  },
+  "search": {
+    "request": {
+      "method": "GET",
+      "url": "https://api.example.com/books?q={QUERY}",
+      "headers": {
+        "Accept": "application/json"
+      },
+      "timeout": 15000
+    },
+    "response": {
+      "type": "json",
+      "resultsPath": "items",
+      "mapping": {
+        "title": "title",
+        "author": "author"
+      }
+    }
+  }
+}
