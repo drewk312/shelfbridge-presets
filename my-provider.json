@@ -1,8 +1,8 @@
 {
   "kind": "search",
-  "id": "my-provider",
-  "name": "My Provider",
-  "description": "Search source for the private library backend — ebooks and audiobooks from the hosted index.",
+  "id": "inkecho-library",
+  "name": "Ink & Echo Library",
+  "description": "Search source for the Ink & Echo hosted backend — ebooks and audiobooks from the private index.",
   "trustLabel": "Private",
   "lawfulNote": "Only use this with catalogs you are allowed to access.",
   "version": "1.0.0",
