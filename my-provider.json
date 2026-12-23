@@ -1,29 +1,49 @@
 {
-  "kind": "metadata",
+  "kind": "search",
   "id": "my-provider",
   "name": "My Provider",
-  "description": "Catalog metadata for my private library.",
+  "description": "Search source for the private library backend — ebooks and audiobooks from the hosted index.",
   "trustLabel": "Private",
   "lawfulNote": "Only use this with catalogs you are allowed to access.",
+  "version": "1.0.0",
   "capabilities": {
-    "search": true
+    "search": true,
+    "acquire": true
   },
   "search": {
     "request": {
-      "method": "GET",
-      "url": "https://api.example.com/books?q={QUERY}",
+      "method": "POST",
+      "url": "https://search.inkecho.duckdns.org/public/all/search",
       "headers": {
-        "Accept": "application/json"
+        "Accept": "application/json",
+        "Content-Type": "application/json"
       },
-      "timeout": 15000
+      "body": {
+        "title": "{TITLE}",
+        "author": "{AUTHOR}",
+        "limit": 80
+      },
+      "timeout": 45000
     },
     "response": {
       "type": "json",
-      "resultsPath": "items",
+      "resultsPath": "results",
       "mapping": {
         "title": "title",
-        "author": "author"
+        "author": "author",
+        "narrator": "narrator",
+        "magnetUrl": "magnetUrl",
+        "audioUrl": "audioUrl",
+        "ebookUrl": "ebookUrl",
+        "archiveUrl": "url",
+        "format": "format",
+        "sizeBytes": "sizeBytes",
+        "seeders": "seeders"
       }
     }
+  },
+  "rateLimit": {
+    "requestsPerMinute": 20,
+    "retryAfterMs": 3000
   }
 }
